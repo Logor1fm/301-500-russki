@@ -1,0 +1,1346 @@
+```html
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Орыс тілі — 2-бөлім: Емтихандық тесттер (198 сұрақ)</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+    }
+    ::-webkit-scrollbar {
+      width: 6px;
+      height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .animate-fade-in {
+      animation: fadeIn 0.25s ease-out forwards;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col antialiased selection:bg-teal-100 selection:text-teal-900">
+
+  <!-- Top Navigation Header -->
+  <header class="bg-white border-b border-slate-200 sticky top-0 z-30 shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <button onclick="goHome()" class="flex items-center gap-3 text-left group focus:outline-none">
+        <div class="w-10 h-10 rounded-xl bg-teal-600 text-white flex items-center justify-center font-extrabold text-sm sm:text-base shadow-sm group-hover:bg-teal-700 transition">
+          2-Б
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="text-base sm:text-lg font-bold text-slate-900 leading-tight">Орыс тілі • 2-бөлім</h1>
+            <span class="hidden md:inline-block px-2 py-0.5 rounded-md bg-teal-50 text-teal-700 border border-teal-200 text-[11px] font-bold">
+              ЭКЗАМЕНДІК ТЕСТТЕР
+            </span>
+          </div>
+          <p class="text-xs text-slate-500 hidden sm:block">198 сұрақтық толық емтихан базасы (50 сұрақтан 4 модуль)</p>
+        </div>
+      </button>
+
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div id="header-timer" class="hidden items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-100 text-slate-700 text-xs sm:text-sm font-semibold tabular-nums">
+          <svg class="w-4 h-4 text-teal-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+          </svg>
+          <span id="timer-display">00:00</span>
+        </div>
+        <button id="home-btn" onclick="goHome()" class="hidden px-3 py-2 rounded-xl text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 hover:bg-slate-100 transition border border-slate-200">
+          ← Модульдерге оралу
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Area -->
+  <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-6 sm:py-8">
+
+    <!-- ==================== 1. HOME / MODULE SELECTION VIEW ==================== -->
+    <section id="view-home" class="animate-fade-in space-y-8">
+      <!-- Hero Banner -->
+      <div class="bg-gradient-to-br from-teal-700 via-emerald-700 to-cyan-800 rounded-3xl p-6 sm:p-8 text-white shadow-lg relative overflow-hidden">
+        <div class="relative z-10 max-w-3xl space-y-3">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/15 backdrop-blur-sm text-xs font-semibold tracking-wide">
+            <span>📘 2-БӨЛІМ: ЭКЗАМЕНДІК ТЕСТТЕР</span>
+            <span>•</span>
+            <span>📚 Барлығы 198 сұрақ</span>
+            <span>•</span>
+            <span>🔀 Нұсқалар ауысады</span>
+          </div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight">
+            «Русский язык» пәні бойынша емтихандық тесттер (2-бөлім)
+          </h2>
+          <p class="text-teal-50 text-sm sm:text-base leading-relaxed">
+            Лексикология, фразеология, фонетика, сөзжасам және морфология бөлімдері бойынша 198 сұрақ 50 сұрақтан 4 модульге бөлінген. Әр тапсырған сайын жауап нұсқалары (A–E) кездейсоқ ретпен ауысып отырады, ал қате жауап бергенде себебі бірден түсіндіріледі.
+          </p>
+        </div>
+        <div class="hidden lg:block absolute -right-10 -bottom-12 w-64 h-64 rounded-full bg-white/10 blur-2xl pointer-events-none"></div>
+      </div>
+
+      <!-- Overall Progress & Quick Actions -->
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-emerald-50 text-emerald-600 flex items-center justify-center font-bold text-xl">
+            ✓
+          </div>
+          <div>
+            <p class="text-xs font-medium text-slate-500 uppercase tracking-wider">Меңгерілген сұрақтар</p>
+            <p class="text-2xl font-extrabold text-slate-900"><span id="stat-mastered">0</span> <span class="text-sm font-medium text-slate-400">/ 198</span></p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex items-center gap-4">
+          <div class="w-12 h-12 rounded-2xl bg-rose-50 text-rose-600 flex items-center justify-center font-bold text-xl">
+            !
+          </div>
+          <div>
+            <p class="text-xs font-medium text-slate-500 uppercase tracking-wider">Қате жіберілгендер</p>
+            <p class="text-2xl font-extrabold text-slate-900" id="stat-mistakes">0</p>
+          </div>
+        </div>
+
+        <div class="bg-white rounded-2xl p-5 border border-slate-200 shadow-sm flex flex-col justify-center gap-2">
+          <button id="btn-practice-mistakes" onclick="startMistakesMode()" disabled class="w-full py-2.5 px-4 rounded-xl font-semibold text-sm bg-rose-600 text-white hover:bg-rose-700 disabled:opacity-40 disabled:cursor-not-allowed transition shadow-sm flex items-center justify-center gap-2">
+            <span>🎯 Қате сұрақтармен жұмыс</span>
+          </button>
+          <button onclick="resetAllProgress()" class="w-full py-1.5 px-3 rounded-lg text-xs font-medium text-slate-500 hover:text-slate-800 hover:bg-slate-100 transition">
+            Статистиканы тазарту
+          </button>
+        </div>
+      </div>
+
+      <!-- 4 Modules Grid (50 Questions each) -->
+      <div>
+        <div class="flex items-center justify-between mb-4">
+          <h3 class="text-lg sm:text-xl font-bold text-slate-900">Тест модульдерін таңдаңыз (50 сұрақтан)</h3>
+          <span class="text-xs sm:text-sm text-slate-500 font-medium">4 модуль • Барлығы 198 сұрақ</span>
+        </div>
+
+        <div id="sections-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5">
+          <!-- Cards populated by JS -->
+        </div>
+      </div>
+
+      <!-- All 198 Mixed Mode Banner -->
+      <div class="bg-white rounded-2xl p-5 sm:p-6 border border-slate-200 shadow-sm flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <h4 class="text-base sm:text-lg font-bold text-slate-900">🔥 Барлық 198 сұрақ (Аралас емтихан режимі)</h4>
+          <p class="text-xs sm:text-sm text-slate-500">2-бөлімдегі барлық 198 сұрақтың реті де, жауап нұсқалары да толық араластырылып беріледі.</p>
+        </div>
+        <button onclick="startAllMixedMode()" class="shrink-0 px-5 py-3 rounded-xl bg-slate-900 text-white text-sm font-semibold hover:bg-slate-800 transition shadow-sm">
+          198 сұрақты бастау →
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== 2. QUIZ ACTIVE VIEW ==================== -->
+    <section id="view-quiz" class="hidden animate-fade-in">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+        <!-- Left / Main Question Card (8 cols) -->
+        <div class="lg:col-span-8 space-y-5">
+          <!-- Top Progress Card -->
+          <div class="bg-white rounded-2xl p-4 sm:p-5 border border-slate-200 shadow-sm space-y-3">
+            <div class="flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span id="quiz-section-badge" class="inline-block px-3 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-bold">
+                  Бөлім 2.1 (1–50 сұрақтар)
+                </span>
+                <span id="quiz-orig-num" class="ml-2 text-xs font-medium text-slate-400">
+                  Базадағы №1
+                </span>
+              </div>
+              <div class="flex items-center gap-3 text-xs sm:text-sm font-semibold">
+                <span class="text-emerald-600 bg-emerald-50 px-2.5 py-1 rounded-lg">Дұрыс: <span id="live-correct">0</span></span>
+                <span class="text-rose-600 bg-rose-50 px-2.5 py-1 rounded-lg">Қате: <span id="live-wrong">0</span></span>
+                <span class="text-slate-700 bg-slate-100 px-2.5 py-1 rounded-lg"><span id="q-current-idx">1</span> / <span id="q-total-idx">50</span></span>
+              </div>
+            </div>
+            <!-- Progress Bar -->
+            <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+              <div id="quiz-progress-bar" class="h-full bg-teal-600 transition-all duration-300 rounded-full" style="width: 2%"></div>
+            </div>
+          </div>
+
+          <!-- Question & Options Card -->
+          <div class="bg-white rounded-3xl p-5 sm:p-8 border border-slate-200 shadow-sm space-y-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-teal-600 mb-2">
+                Сұрақ <span id="q-number-label">1</span>
+              </div>
+              <h2 id="question-text" class="text-lg sm:text-xl font-bold text-slate-900 leading-relaxed">
+                Сұрақ мәтіні осында жүктеледі...
+              </h2>
+            </div>
+
+            <!-- Options Container -->
+            <div id="options-container" class="space-y-3">
+              <!-- Option buttons rendered dynamically -->
+            </div>
+
+            <!-- Instant Explanation Box -->
+            <div id="feedback-box" class="hidden rounded-2xl p-4 sm:p-5 border transition-all animate-fade-in">
+              <div class="flex items-start gap-3">
+                <div id="feedback-icon" class="w-8 h-8 rounded-xl flex items-center justify-center shrink-0 font-bold text-base mt-0.5">
+                </div>
+                <div class="space-y-1.5 flex-1">
+                  <h4 id="feedback-title" class="font-bold text-sm sm:text-base"></h4>
+                  <p id="feedback-correct-line" class="text-xs sm:text-sm font-semibold"></p>
+                  <div id="feedback-explanation" class="text-xs sm:text-sm leading-relaxed pt-1 border-t border-black/10"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Navigation Footer -->
+            <div class="pt-4 border-t border-slate-100 flex flex-wrap items-center justify-between gap-3">
+              <button id="btn-prev" onclick="prevQuestion()" class="px-4 py-2.5 rounded-xl border border-slate-200 text-slate-700 font-semibold text-sm hover:bg-slate-50 disabled:opacity-40 disabled:cursor-not-allowed transition">
+                ← Алдыңғы
+              </button>
+
+              <div class="flex items-center gap-2 sm:gap-3">
+                <button id="btn-finish-early" onclick="finishQuiz()" class="px-4 py-2.5 rounded-xl border border-teal-200 text-teal-700 bg-teal-50/70 font-semibold text-sm hover:bg-teal-100 transition">
+                  Тестті аяқтау
+                </button>
+                <button id="btn-next" onclick="nextQuestion()" class="px-6 py-2.5 rounded-xl bg-teal-600 text-white font-semibold text-sm hover:bg-teal-700 transition shadow-sm">
+                  Келесі сұрақ →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Sidebar: Question Navigator Grid (4 cols) -->
+        <aside class="lg:col-span-4 bg-white rounded-3xl p-5 border border-slate-200 shadow-sm space-y-4">
+          <div class="flex items-center justify-between">
+            <h3 class="font-bold text-slate-900 text-sm sm:text-base">Сұрақтар картасы</h3>
+            <span class="text-xs text-slate-500">Пернелер: 1-5, Enter</span>
+          </div>
+
+          <div class="flex items-center gap-4 text-xs text-slate-600 pb-2 border-b border-slate-100">
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-emerald-500 inline-block"></span> Дұрыс</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-rose-500 inline-block"></span> Қате</span>
+            <span class="flex items-center gap-1.5"><span class="w-3 h-3 rounded-sm bg-slate-200 inline-block"></span> Бос</span>
+          </div>
+
+          <div id="question-nav-grid" class="grid grid-cols-5 sm:grid-cols-10 lg:grid-cols-5 gap-2 max-h-80 overflow-y-auto pr-1">
+            <!-- Number buttons -->
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== 3. RESULTS & DETAILED REVIEW VIEW ==================== -->
+    <section id="view-results" class="hidden animate-fade-in space-y-6">
+      <!-- Score Summary Card -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 border border-slate-200 shadow-sm">
+        <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+          <div class="space-y-2">
+            <div class="flex flex-wrap items-center gap-2">
+              <span id="res-section-title" class="inline-block px-3 py-1 rounded-lg bg-teal-50 text-teal-700 text-xs font-bold">
+                Бөлім 2.1 нәтижесі
+              </span>
+              <span id="res-grade-badge" class="inline-block px-3 py-1 rounded-lg text-xs font-extrabold">
+                Баға: 5 (Өте жақсы)
+              </span>
+            </div>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900" id="res-headline">
+              Тест аяқталды!
+            </h2>
+            <p class="text-sm text-slate-600" id="res-subtext">
+              Төменде қай сұрақтарға дұрыс, қай сұрақтарға қате жауап бергеніңізді толық көре аласыз.
+            </p>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-wrap gap-3 w-full md:w-auto">
+            <button id="btn-retry-wrong-session" onclick="retrySessionMistakes()" class="hidden flex-1 md:flex-none px-4 py-3 rounded-xl bg-rose-600 text-white text-sm font-semibold hover:bg-rose-700 transition shadow-sm">
+              🎯 Қате сұрақтарды қайта тапсыру
+            </button>
+            <button onclick="restartCurrentSection()" class="flex-1 md:flex-none px-4 py-3 rounded-xl bg-teal-600 text-white text-sm font-semibold hover:bg-teal-700 transition shadow-sm">
+              🔀 Қайта тапсыру (нұсқаларды ауыстырып)
+            </button>
+            <button onclick="goHome()" class="flex-1 md:flex-none px-4 py-3 rounded-xl border border-slate-200 text-slate-700 text-sm font-semibold hover:bg-slate-50 transition">
+              Басты бетке
+            </button>
+          </div>
+        </div>
+
+        <!-- 4 Metric Boxes -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4 mt-6 pt-6 border-t border-slate-100">
+          <div class="p-4 rounded-2xl bg-slate-50 border border-slate-100">
+            <p class="text-xs font-medium text-slate-500">Нәтиже (%)</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-teal-600 mt-1" id="res-percent">0%</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-emerald-50/70 border border-emerald-100">
+            <p class="text-xs font-medium text-emerald-700">Дұрыс жауаптар</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-emerald-600 mt-1" id="res-correct">0</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-rose-50/70 border border-rose-100">
+            <p class="text-xs font-medium text-rose-700">Қате жауаптар</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-rose-600 mt-1" id="res-wrong">0</p>
+          </div>
+          <div class="p-4 rounded-2xl bg-amber-50/70 border border-amber-100">
+            <p class="text-xs font-medium text-amber-700">Жұмсалған уақыт</p>
+            <p class="text-2xl sm:text-3xl font-extrabold text-amber-600 mt-1" id="res-time">00:00</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Filter Tabs & Detailed Review List -->
+      <div class="bg-white rounded-3xl p-5 sm:p-7 border border-slate-200 shadow-sm space-y-5">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-4 border-b border-slate-100">
+          <h3 class="text-lg font-bold text-slate-900">Сұрақтар бойынша толық талдау</h3>
+          <div class="inline-flex p-1 rounded-xl bg-slate-100 self-start">
+            <button onclick="filterReview('all')" id="tab-all" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-900 shadow-sm transition">
+              Барлығы (<span id="count-all">0</span>)
+            </button>
+            <button onclick="filterReview('wrong')" id="tab-wrong" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+              Қателер (<span id="count-wrong">0</span>)
+            </button>
+            <button onclick="filterReview('correct')" id="tab-correct" class="px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition">
+              Дұрыстар (<span id="count-correct">0</span>)
+            </button>
+          </div>
+        </div>
+
+        <div id="review-list" class="space-y-4">
+          <!-- Detailed question cards rendered here -->
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Custom Modal for Confirmations -->
+  <div id="custom-modal" class="hidden fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-xs flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full p-6 shadow-xl space-y-4 animate-fade-in">
+      <h3 id="modal-title" class="text-lg font-bold text-slate-900">Растау</h3>
+      <p id="modal-body" class="text-sm text-slate-600 leading-relaxed"></p>
+      <div class="flex justify-end gap-3 pt-2">
+        <button onclick="closeModal()" class="px-4 py-2 rounded-xl border border-slate-200 text-sm font-semibold text-slate-700 hover:bg-slate-50">
+          Бас тарту
+        </button>
+        <button id="modal-confirm-btn" class="px-4 py-2 rounded-xl bg-rose-600 text-white text-sm font-semibold hover:bg-rose-700">
+          Иә, растаймын
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // COMPLETE 198-QUESTION DATABASE ("Экзаменационные тесты по дисциплине «Русский язык» — 2-бөлім")
+    // Format: [origLabel, questionText, [opt0, opt1, opt2, opt3, opt4], correctIndex, explanation]
+    // =========================================================================
+    const RAW_QUESTIONS = [
+      // ==================== MODULE 2.1 (Questions 1–50) ====================
+      ["№1", "Как называются слова, близкие по значению, но разные по написанию и звучанию?", ["омонимы", "антонимы", "фразеологизмы", "синонимы", "неологизмы"], 3, "Мағынасы жақын, бірақ жазылуы мен дыбысталуы әртүрлі сөздер синонимдер (синонимы) деп аталады (мысалы: смелый — храбрый)."],
+      ["№2", "Как называются такие слова: норка (мышиная) и норка (мех), ключ (от замка) и ключ (музыкальный)?", ["синонимы", "омонимы", "антонимы", "фразеологизмы", "неологизмы"], 1, "Жазылуы мен дыбысталуы бірдей, бірақ лексикалық мағынасы мүлдем бөлек сөздер омонимдер (омонимы) деп аталады."],
+      ["№3", "Что такое многозначность слова?", ["свойство слова употребляться в разных значениях", "противоположность слов по значению", "калькирование иноязычных слов и выражений", "переход слов из одной части речи в другую", "ограниченность слова в употреблении"], 0, "Көпмағыналылық (многозначность / полисемия) — бір сөздің бірнеше өзара байланысты мағынада қолданылу қасиеті."],
+      ["№4", "Какой из данных фразеологизмов подходит по значению к словосочетанию: бежать очень быстро?", ["ломать голову", "сломя голову", "взяться за голову", "очертя голову", "повесив голову"], 1, "«Сломя голову» — өте жылдам, басын ала қашу/жүгіру (бежать стремглав, очень быстро). «Очертя голову» — ойланбастан, тәуекелге бару дегенді білдіреді."],
+      ["№5", "Укажите ряд, состоящий из многозначных слов:", ["вид, крупный, волнение", "метафора, эпитет, сравнение", "орфоэпия, морфема, синтаксис", "протон, электрод, бином", "компьютер, консенсус, брокер"], 0, "«Вид, крупный, волнение» — жалпыхалықтық көпмағыналы сөздер (мысалы: внешний вид, вид растения; крупный дождь, крупный учёный; морское волнение, душевное волнение). Қалған қатарлардағы терминдер бір мағыналы."],
+      ["№6", "Фразеологизмы – это…:", ["устойчивые сочетания слов", "слова одинаковые по звучанию", "слова одинаковые по значению", "слова с противоположным значением", "слова иноязычного происхождения"], 0, "Фразеологизмдер — тұтас бір мағына беретін тұрақты сөз тіркестері (устойчивые сочетания слов)."],
+      ["№7", "Слова одинаковые по звучанию и написанию, но разные по лексическому значению:", ["омонимы", "антонимы", "синонимы", "неологизмы", "фразеологизмы"], 0, "Бұл — лексикалық омонимдердің (омонимы) анықтамасы."],
+      ["№8", "Архаизмы это…", ["новые слова", "устаревшие слова", "устойчивые сочетания слов", "профессиональные слова", "заимствованные слова"], 1, "Архаизмдер — қазіргі тілде басқа сөздермен алмастырылған көнерген сөздер (устаревшие слова: чело — лоб, очи — глаза)."],
+      ["№9", "Неологизмы это...", ["слова одинаковые по звучанию", "новые слова", "слова с противоположным значением", "устойчивое сочетание слов", "слова одинаковые по значению"], 1, "Неологизмдер — тілде жаңадан пайда болған сөздер (новые слова)."],
+      ["№10", "Слова кран (водопроводный) и кран (строительный) — это…", ["омонимы", "антонимы", "многозначные слова", "синонимы", "неологизмы"], 0, "Орыс тілінде «кран» (су шүмегі) және «кран» (құрылыс краны) мағыналық байланысын жоғалтқан омонимдер (омонимы) болып саналады."],
+      ["№11", "Найдите слова-синонимы:", ["снег, лед, мороз", "вьюга, метелица, дождь", "зима, лето, осень", "день, ночь, утро", "метель, пурга, буран"], 4, "«Метель, пурга, буран» — барлығы боран, қарлы дауыл мағынасын білдіретін синонимдер."],
+      ["№12", "Словари, объясняющие происхождение слов, называются…", ["историческими", "этимологическими", "фразеологическими", "толковыми", "областными"], 1, "Сөздердің шығу тегі мен тарихын түсіндіретін сөздіктер этимологиялық (этимологические) деп аталады."],
+      ["№13", "Выделите фразеологизмы, пришедшие из мифологии:", ["Ахиллесова пята, рог изобилия", "иметь значение, играть роль", "конь о четырёх ногах спотыкается, высосать из пальца", "кот наплакал, куры не клюют", "дёшево и сердито, намылить шею"], 0, "«Ахиллесова пята» (әлсіз тұс) және «рог изобилия» (молшылық көзі) ежелгі грек мифологиясынан енген фразеологизмдер."],
+      ["№14", "Прямое значение — это:", ["это первичное, возникшее непосредственно для названия, основное значение слова", "слова с одним лексическим значением", "несколько лексических значений, связанных друг с другом", "это значение вторичное, образное, связанное по смыслу с прямым", "это слова – двойники, одинаковые по звучанию и написанию, но различные по лексическому значению"], 0, "Тура мағына (прямое значение) — затты, құбылысты тікелей атайтын бастапқы, негізгі мағына."],
+      ["№15", "Переносное значение – это:", ["слова с одним лексическим значением", "это первичное, возникшее непосредственно для названия, основное значение слова", "несколько лексических значений, связанных друг с другом", "это значение вторичное, образное, связанное по смыслу с прямым", "это слова – двойники, одинаковые по звучанию и написанию, но различные по лексическому значению"], 3, "Ауыспалы мағына (переносное значение) — тура мағынамен байланысты туындаған бейнелі, екіншілік мағына."],
+      ["№16", "Многозначные слова – это слова, имеющие:", ["это значение вторичное, образное, связанное по смыслу с прямым", "это первичное, возникшее непосредственно для названия, основное значение слова", "несколько лексических значений, связанных друг с другом", "слова с одним лексическим значением", "это слова – двойники, одинаковые по звучанию и написанию, но различные по лексическому значению"], 2, "Көпмағыналы сөздерде өзара мағыналық байланысы бар бірнеше лексикалық мағына болады."],
+      ["№17", "Найдите слово, употребленное в переносном значении:", ["лавина – то, что движется стремительно, массой, например, человеческая лавина", "лавина – масса снега, падающая с гор, снежный обвал", "древний – существовавший или возникший в отдаленном прошлом, очень давний, старинный", "банка – емкость – посуда (банка с вареньем)", "диалектизм – это слово или оборот речи из какого-нибудь диалекта"], 0, "«Человеческая лавина» (адамдар тасқыны) — таудан құлаған қар көшкініне ұқсату арқылы жасалған ауыспалы мағына."],
+      ["№18", "Антонимы – это слова …", ["с противоположным значением", "одинаковые по звучанию", "одинаковые по значению", "устойчивые сочетания слов", "новые слова"], 0, "Антонимдер — мағыналары бір-біріне қарама-қарсы сөздер (добро — зло, день — ночь)."],
+      ["№19", "Укажите синоним к слову думать:", ["ломать голову", "очертя голову", "взять себя в руки", "коптить небо", "рубить с плеча"], 0, "«Ломать голову» — қатты ойлану, бас қатыру (напряжённо думать)."],
+      ["№20", "Найдите лишнее слово в синонимическом ряду:", ["водитель", "всадник", "наездник", "верховой", "конный"], 0, "«Всадник, наездник, верховой, конный» — атқа мінген адам (салт атты) деген синонимдер, ал «водитель» — көлік жүргізушісі (артық сөз)."],
+      ["№21", "Найдите лишнее слово в синонимическом ряду:", ["наблюдательный", "сердечный", "отзывчивый", "чуткий", "душевный"], 0, "«Сердечный, отзывчивый, чуткий, душевный» — мейірімді, жанашыр деген синонимдер, ал «наблюдательный» (байқампаз) бұл қатарға жатпайды."],
+      ["№22", "Найдите лишнее слово в синонимическом ряду:", ["безлюдный", "безмятежный", "пустынный", "глухой", "необитаемый"], 1, "«Безлюдный, пустынный, глухой, необитаемый» — елсіз, адам тұрмайтын жер; ал «безмятежный» (уайымсыз, тыныш) мағынасы бөлек сөз."],
+      ["№23", "Слова фальшивый и естественный являются:", ["синонимами", "антонимами", "омонимами", "паронимами", "омофонами"], 1, "«Фальшивый» (жасанды) және «естественный» (табиғи) — қарама-қарсы мағыналы антонимдер."],
+      ["№24", "Слова лицезреть и видеть являются:", ["синонимами", "антонимами", "омонимами", "паронимами", "омофонами"], 0, "«Лицезреть» (көтеріңкі стильде «көру») және «видеть» — синонимдер."],
+      ["№25", "Слова невежа и невежда являются:", ["паронимами", "антонимами", "омонимами", "синонимами", "омофонами"], 0, "Айтылуы ұқсас, бірақ мағынасы әртүрлі сөздер — паронимдер: «невежа» (дөрекі, тәрбиесіз адам) және «невежда» (надан, білімсіз адам)."],
+      ["№26", "Укажите, к какому типу лексических единиц относятся слова ланиты, чело, перст, глас, десница:", ["архаизмы", "неологизмы", "омонимы", "диалектизмы", "историзмы"], 0, "Бұл сөздердің қазіргі тілде баламасы бар (щёки, лоб, палец, голос, правая рука), сондықтан олар архаизмдерге жатады."],
+      ["№27", "Укажите, к какому типу лексических единиц относятся слова гусар, уездный, камер-юнкер, земство:", ["диалектизмы", "неологизмы", "омонимы", "историзмы", "архаизмы"], 3, "Бұл сөздер белгілі бір тарихи дәуірдің жойылған шендері мен мекемелерін білдіреді, сондықтан историзмдер деп аталады."],
+      ["№28", "Найдите синоним к фразеологизму как в воду канул:", ["как снег на голову", "как сквозь землю провалился", "как две капли воды", "как гром среди ясного неба", "витать в облаках"], 1, "«Как в воду канул» және «как сквозь землю провалился» екеуі де «із-түзсіз жоғалып кетті» (бесследно исчез) деген мағынаны білдіреді."],
+      ["№29", "Наука, изучающая устойчивые сочетания слов:", ["этимология", "фразеология", "лексикология", "морфемика", "синтаксис"], 1, "Тұрақты сөз тіркестерін зерттейтін тіл білімінің саласы — фразеология."],
+      ["№30", "Укажите фразеологизм со значением чувствовать себя свободно, комфортно:", ["как рыба в воде", "как снег на голову", "как воды в рот набрать", "как рак на мели", "как корова на льду"], 0, "«Как рыба в воде» — өзін еркін, ыңғайлы сезіну (чувствовать себя свободно, уверенно)."],
+      ["№31", "Выберите фразеологизм со значением очень опытный человек:", ["без царя в голове", "стреляный воробей", "ни рыба ни мясо", "голова садовая", "одного поля ягоды"], 1, "«Стреляный воробей» — көпті көрген, тәжірибелі адам (опытный, бывалый человек)."],
+      ["№32", "Укажите фразеологизм со значением сделано очень аккуратно:", ["комар носа не подточит", "в порядке вещей", "голова варит", "играть в кошки-мышки", "в один голос"], 0, "«Комар носа не подточит» — мінсіз, өте ұқыпты жасалған, ешқандай мін таба алмайсың."],
+      ["№33", "Назовите фразеологизм со значением мастер своего дела:", ["калиф на час", "золотые руки", "руки-крюки", "на скорую руку", "сломя голову"], 1, "«Золотые руки» (алтын қолды) — өз ісінің шебері."],
+      ["№34", "Укажите фразеологизм со значением ничего не видно, полностью темно:", ["ни зги не видно", "с открытой душой", "коломенская верста", "в переднем углу", "звёздный час"], 0, "«Ни зги не видно» — көзге түртсе көргісіз қараңғы, ештеңе көрінбейді."],
+      ["№35", "Выделите фразеологизм со значением молчать:", ["бить баклуши", "воды в рот набрать", "звёздный час", "провалиться сквозь землю", "рукой подать"], 1, "«Воды в рот набрать» — аузына су толтырып алғандай үндемеу, тіс жармау (молчать)."],
+      ["№36", "Укажите фразеологизм со значением мечтать:", ["строить воздушные замки", "бить баклуши", "глазом не моргнуть", "водить за нос", "перемывать косточки"], 0, "«Строить воздушные замки» — қиялдау, орындалмайтын армандар құру (мечтать)."],
+      ["№37", "Назовите фразеологизм со значением обманывать:", ["водить за нос", "бить баклуши", "строить воздушные замки", "глаза на лоб лезут", "дать задний ход"], 0, "«Водить за нос» — алдау, уәде беріп орындамау (обманывать)."],
+      ["№38", "Укажите фразеологизм со значением успех, лучшие минуты жизни:", ["воздушные замки", "звёздный час", "альфа и омега", "нить Ариадны", "куры не клюют"], 1, "«Звёздный час» — жұлдызды сәт, өмірдегі ең үлкен табыс пен даңқ кезеңі."],
+      ["№39", "Укажите значение фразеологизма играть в кошки-мышки:", ["хитрить, стараясь обмануть", "не говорить лишнего", "намекать на что-либо", "брать на себя ответственность", "погружаться в сон, дремать"], 0, "«Играть в кошки-мышки» — біреуді алдауға тырысып қулық жасау (хитрить, лукавить)."],
+      ["№40", "Укажите фразеологизм, синонимичный выражению искренний человек:", ["с открытой душой", "с камнем за пазухой", "воды в рот набрать", "ахиллесова пята", "нить Ариадны"], 0, "«С открытой душой» — ақкөңіл, ашық-жарқын, шынайы адам."],
+      ["№41", "Сколько звуков в слове солнце?", ["6", "5", "7", "8", "4"], 1, "«Солнце» сөзінде 6 әріп бар, бірақ «л» дыбысы айтылмайды (непроизносимый согласный): [со́нцэ] — 5 дыбыс."],
+      ["№42", "Укажите звонкие согласные звуки:", ["[р], [к], [г], [х]", "[н], [р], [м], [л]", "[з], [с], [л], [м]", "[н], [п], [б], [в]", "[д], [т], [ш], [к]"], 1, "[н], [р], [м], [л] — барлығы үнді, ұяң дауыссыз дыбыстар (звонкие сонорные согласные). Басқа қатарларда қатаң дыбыстар бар ([к], [х], [с], [п], [т], [ш])."],
+      ["№43", "Сколько звуков в слове лось?", ["4", "3", "2", "5", "1"], 1, "«Лось» сөзінде 4 әріп бар, бірақ «ь» (жіңішкелік белгісі) дыбыс бермейді: [лос'] — 3 дыбыс."],
+      ["№44", "Раздел науки о языке, в котором изучаются звуки речи:", ["орфография", "фонетика", "орфоэпия", "графика", "морфология"], 1, "Тіл дыбыстарын зерттейтін сала — фонетика."],
+      ["№45", "Укажите слова, состоящие из трех слогов:", ["парта, юрта, синий", "конвой, медведь, рысь", "прибор, март, река", "машина, озеро, ягоды", "ночь, день, свет"], 3, "Дауысты дыбыстар саны бойынша: ма-ши-на (3), о-зе-ро (3), я-го-ды (3). Барлығы 3 буыннан тұрады."],
+      ["№46", "Согласный звук не может быть:", ["глухим или звонким", "звонким или мягким", "ударным или безударным", "твердым или звонким", "глухим или звонким"], 2, "Екпінді немесе екпінсіз (ударным или безударным) тек дауысты дыбыстар бола алады, дауыссыз дыбыстарға екпін түспейді."],
+      ["№47", "Укажите строку, где в словах звуков меньше, чем букв:", ["жокей, шофер, шорох", "грустный, сердце, щавель", "край, стая, семя", "бюро, слева, форма", "моя, юла, яма"], 1, "«Грустный» (7 әріп, 6 дыбыс — т айтылмайды), «сердце» (6 әріп, 5 дыбыс — д айтылмайды), «щавель» (6 әріп, 5 дыбыс — ь дыбыс бермейді)."],
+      ["№48", "Укажите слова, состоящие из одного слога:", ["парта, доска, окно", "миллиметр, ваза, цветы", "герань, клетка, попугай", "ночь, сад, тень", "сарай, тапки, шляпа"], 3, "«Ночь, сад, тень» сөздерінің әрқайсысында бір-бір дауысты дыбыс бар, сондықтан олар бір буынды."],
+      ["№49", "Когда буквы е, ё, ю, я обозначают 2 звука?", ["после согласной глухой", "только в конце слова", "только после звонких согласных", "после гласной, после ь, ъ, в начале слова", "только в начале слова"], 3, "Е, ё, ю, я әріптері сөз басында (яма), дауысты дыбыстан кейін (маяк) және ь, ъ белгілерінен кейін (вьюга, подъезд) 2 дыбыс береді."],
+      ["№50", "Сколько звуков в слове веер?", ["6", "5", "7", "8", "4"], 1, "«Веер» сөзінде 4 әріп бар, бірақ екінші «е» дауысты «е»-ден кейін тұрғандықтан 2 дыбыс береді: [в'э́й'ир] — 5 дыбыс."],
+
+      // ==================== MODULE 2.2 (Questions 51–100) ====================
+      ["№51", "Укажите согласный звук, который всегда мягкий:", ["[ж]", "[ч']", "[ш]", "[н']", "[б']"], 1, "[ч'] және [щ'] дыбыстары орыс тілінде әрқашан жіңішке (всегда мягкие). [ж], [ш], [ц] — әрқашан жуан."],
+      ["№52", "Какая пара букв не обозначает звуков?", ["а-я", "е-ё", "ь-ъ", "и-й", "ш-щ"], 2, "Жіңішкелік (ь) және айыру (ъ) белгілері ешқандай дыбыс білдірмейді."],
+      ["№53", "Укажите гласные звуки:", ["[э], [и], [о], [н]", "[а], [б], [р], [у]", "[ы], [ж], [и], [э]", "[с], [з], [г], [в]", "[э], [о], [а], [у]"], 4, "[э], [о], [а], [у] — барлығы дауысты дыбыстар (гласные звуки). Қалған қатарларда дауыссыз дыбыстар ([н], [б], [р], [ж], [с] т.б.) бар."],
+      ["№54", "Укажите слово, в котором происходит процесс оглушения звонкого согласного:", ["дом", "весна", "зонт", "зуб", "окно"], 3, "«Зуб» сөзінің соңындағы ұяң [б] дыбысы қатаң [п] дыбысына айналады (оглушение): [зуп]."],
+      ["№55", "Укажите слово, в котором происходит процесс озвончения глухого согласного:", ["сбить", "зима", "озеро", "доска", "тетрадь"], 0, "«Сбить» сөзіндегі қатаң [с] приставкасы ұяң [б'] дыбысының алдында ұяңданады (озвончение): [зб'ит']."],
+      ["№56", "Укажите согласный звук:", ["[и]", "[у]", "[ы]", "[о]", "[й]"], 4, "[й'] — дауыссыз дыбыс (согласный звук), ал [и], [у], [ы], [о] — дауысты дыбыстар."],
+      ["№57", "Укажите согласный звук, парный по глухости-звонкости:", ["[н]", "[т]", "[р]", "[л]", "[м]"], 1, "[т] дыбысының ұяң жұбы бар: [т] — [д]. Ал [н], [р], [л], [м] — жұпсыз үнді дыбыстар."],
+      ["№58", "В каком слове все согласные твёрдые?", ["договор", "пение", "косьба", "лён", "полночь"], 0, "«Договор» сөзіндегі барлық дауыссыз дыбыстар жуан: [д], [г], [в], [р]. Қалғандарында жіңішке дауыссыздар бар."],
+      ["№59", "Укажите слово, в котором согласные твёрдые и мягкие:", ["работа", "сын", "шорох", "метель", "тополь"], 4, "«Тополь» сөзінде [т], [п] — жуан, ал [л'] — жіңішке. («Работа, сын, шорох» — бәрі жуан; «метель» — бәрі жіңішке: [м'], [т'], [л'])."],
+      ["№60", "Какие гласные пишутся после шипящих ж, ш, щ, ч?", ["-ю-, -я-", "-и-, -у-", "-ы-, -и-", "-ю-, -у-", "-ы-, -ю-"], 1, "Орфография ережесі: ЖИ-ШИ әрпімен «и», ЧУ-ЩУ әрпімен «у» жазылады (-и-, -у-)."],
+      ["№61", "Гласный звук может быть:", ["твердым или мягким", "твердым или звонким", "глухим или звонким", "ударным или безударным", "шипящим или свистящим"], 3, "Дауысты дыбыс екпінді (ударный) немесе екпінсіз (безударный) болады."],
+      ["№62", "Укажите ряд слов, соответствующих следующей модели: приставка – корень – окончание:", ["акация, спокоен, вперед", "ущелье, здание, покой", "брызги, нормировщик, холод", "перелет, недобрый, правнук", "день, издавна, каша"], 3, "«Пере-лёт-☐» (приставка + түбір + нөлдік жалғау), «не-добр-ый» (приставка + түбір + жалғау), «пра-внук-☐» (приставка + түбір + нөлдік жалғау)."],
+      ["№63", "Способ образования слова прибрежный:", ["приставочно-суффиксальный", "приставочный", "суффиксальный", "сложение корней", "бессуффиксный"], 0, "Берег → при-бреж-н-ый: приставка (при-) және жұрнақ (-н-) бір уақытта қосылған (приставочно-суффиксальный способ)."],
+      ["№64", "Форма слова снег:", ["снежный", "снегом", "снеговик", "заснеженный", "снежинка"], 1, "«Снегом» — «снег» сөзінің Творительный падеждегі грамматикалық формасы. Қалғандары — түбірлес жаңа сөздер."],
+      ["№65", "Способ образования слова по-казахски:", ["приставочно-суффиксальный", "приставочный", "суффиксальный", "сложение корней", "бессуффиксный"], 0, "Казахский → по-казахск-и: приставка (по-) және жұрнақ (-и) бір мезгілде жалғанған (приставочно-суффиксальный способ)."],
+      ["№66", "В основу слова могут входить:", ["приставка, корень, суффикс", "приставка, корень, суффикс, окончание", "приставка, корень, окончание", "корень, окончание", "корень, суффикс, окончание"], 0, "Сөз негізіне (основа слова) жалғау (окончание) кірмейді; оған приставка, түбір және жұрнақ кіреді."],
+      ["№68", "Укажите способ образования слов: алмазный, столичный:", ["приставочно-суффиксальный", "приставочный", "суффиксальный", "сложение корней", "бессуффиксный"], 2, "Алмаз + -н- → алмазный; столица + -н- → столичный (суффиксальный способ)."],
+      ["№69", "Определите ряд с разными формами одного слова:", ["плохой, хуже", "расписывать, роспись", "кипятить, кипяток", "сад, садик", "носить, выносить"], 0, "«Плохой» және «хуже» (жай және салыстырмалы шырай) — бір сын есімнің әртүрлі формалары. Қалғандары — түбірлес сөздер."],
+      ["№70", "Укажите слово, образованное сложением основ:", ["перелесок", "книголюб", "умывальник", "африканец", "воскресенье"], 1, "«Книголюб» сөзі екі түбірдің (книга + любить) бірігуі арқылы жасалған (сложение основ)."],
+      ["№80", "Укажите, в каком случае в корне слова пишется о:", ["непром…каемый (плащ)", "прик..саться", "прил..гать", "з...ря", "заг..р"], 0, "«Мок / мак» түбірінде «су өткізбеу, сулану» мағынасында «о» жазылады: непромокаемый. Қалғандарында «а» (прикасаться, прилагать, заря, загар)."],
+      ["№81", "Имя существительное обозначает:", ["количество", "действие", "предмет", "признак", "состав слова"], 2, "Зат есім (имя существительное) затты (предмет) білдіреді және кто? что? сұрақтарына жауап береді."],
+      ["№82", "Укажите имена существительные, не имеющие формы единственного числа:", ["переговоры, чернила, финансы", "молодежь, детвора, листва", "головы, ноги, части", "стулья, учебники, фильмы", "ряды, голуби, книги"], 0, "«Переговоры, чернила, финансы» тек көпше түрде қолданылады (жекеше түрі жоқ). «Молодёжь, детвора, листва» — тек жекеше түрде."],
+      ["№83", "Отметьте вещественные имена существительные:", ["бег, красота, учеба", "крестьянство, листва, профессура", "водород, сливки, железо", "гроза, человек, стол", "стул, парта, молния"], 2, "«Водород, сливки, железо» — заттық (материалдық) зат есімдер (вещественные существительные)."],
+      ["№84", "Укажите существительные общего рода:", ["неряха, разиня, растяпа", "соседка, беда, окно", "Солнце, небо, заря", "Орден, токарь, академик", "Земля, солнце, небо"], 0, "«Неряха, разиня, растяпа» (-а/-я жалғауына бітетін) ер адамға да, әйел адамға да қатысты қолданылатын ортақ тектегі (общий род) зат есімдер."],
+      ["№85", "Укажите нарицательные имена существительные:", ["Кавказ, Урал, Волга", "Владимир, Леонид, Петр", "Москва, Душанбе, Орел", "Лес, гора, озеро", "Орел, Сочи, Светлана"], 3, "«Лес, гора, озеро» — жалпы есімдер (нарицательные существительные), кіші әріппен жазылады."],
+      ["№86", "Отметьте имена существительные, имеющие форму только единственного числа:", ["бег, тишина, молоко", "кассир, ласточка, судья", "булка, девушка, педагог", "духи, белила, дрожжи", "сад, жаворонок, имя"], 0, "«Бег, тишина, молоко» сөздерінің көпше түрі жоқ (только единственное число)."],
+      ["№87", "Укажите разносклоняемые имена существительные:", ["имя, пламя, бремя", "земля, батарея, заря", "аудитория, аудиенция, астрология", "материал, день, ночь", "мать, отец, ребенок"], 0, "«-мя»-ға аяқталатын 10 зат есім (имя, пламя, бремя, время, знамя т.б.) және «путь» сөзі әртүрлі септелетіндерге (разносклоняемые) жатады."],
+      ["№88", "Укажите ряд несклоняемых имен существительных:", ["пальто, радио", "часовой, мороженое", "столовая, командировка", "путь, мать", "стол, стул"], 0, "«Пальто, радио» — шет тілінен енген, септелмейтін (несклоняемые) зат есімдер."],
+      ["№89", "Укажите существительное единственного числа:", ["белила", "чернила", "духи", "молоко", "сливки"], 3, "«Молоко» — жекеше түрдегі (единственное число) зат есім. Қалғандары (белила, чернила, духи, сливки) тек көпше түрде қолданылады."],
+      ["№90", "Укажите строку с существительными, употребляемыми только в ед. числе:", ["очки, духи, брюки, сани", "книга, дом, стена, река", "сахар, бензин, мука, золото", "ветер, дождь, туча", "лес, поле, трава, лист"], 2, "«Сахар, бензин, мука, золото» — заттық зат есімдер, тек жекеше түрде қолданылады."],
+      ["№91", "В каком падеже стоит существительное в предложении: Мы подошли к небольшому озеру?", ["в И.п.", "в Пр.п.", "в Т.п.", "в Р.п.", "в Д.п."], 4, "Подошли (к чему?) к озеру — Дательный падеж (Д.п.)."],
+      ["№92", "Укажите имена существительные, имеющие в родительном падеже множественного числа нулевое окончание:", ["грузин, сапог, солдат", "нож, шалаш, хозяин", "килограмм, апельсин, носки", "помидор, отец, колодец", "храбрец, конь, тетрадь"], 0, "Родительный падеж, көпше түрде: (много) грузин☐, сапог☐, солдат☐ — барлығы нөлдік жалғаулы."],
+      ["№93", "В каком существительном окончание -и:", ["к дяд…", "к лодк…", "о лошад…", "к площадк…", "о берез…"], 2, "«Лошадь» — 3-жіктеу (ж.р., ь-ға бітеді), Предложный падежде «-и» жалғауын алады: о лошади. Қалғандары 1-жіктеу: к дяде, к лодке, к площадке, о берёзе."],
+      ["№94", "Какое слово стоит в предложном падеже?", ["к помощи", "в тени", "без лошади", "мышью", "через площадь"], 1, "В (чём? где?) тени — Предложный падеж. («К помощи» — Д.п., «без лошади» — Р.п., «мышью» — Т.п., «через площадь» — В.п.)."],
+      ["№95", "Президент Республики Казахстан обратился к молодеж… В каком падеже стоит слово молодежь, каково его окончание?", ["в В.п., окончание -е", "в Пр.п., окончание -и", "в Д.п., окончание -е", "в Р.п., окончание -и", "в Д.п., окончание -и"], 4, "Обратился (к кому? к чему? — Дательный падеж) к молодёжи (3-жіктеу, жалғауы -и)."],
+      ["№96", "У какого существительного окончание -е:", ["о молодеж…", "к мыш…", "к вещ…", "к дочер…", "к дочк…"], 4, "«Дочка» — 1-жіктеу, Дательный падежде «-е» жалғауын алады: к дочке. Қалғандары 3-жіктеу: о молодёжи, к мыши, к вещи, к дочери."],
+      ["№97", "Какие существительные в П.п. оканчиваются на -ии:", ["революция, совет, полиция", "Мария, Валерий, Валера", "здание, армия, гений", "Асель, положение, веселье", "Лидия, конституция, знамя"], 2, "«-ие», «-ия», «-ий»-ге бітетін сөздер Предложный падежде «-ии» жалғауын алады: в здании, в армии, о гении."],
+      ["№98", "Президент Республики Казахстан обратился к молодеж… (повторный вопрос экзаменационной базы). Укажите падеж и окончание:", ["в В.п., окончание -е", "в Пр.п., окончание -и", "в Д.п., окончание -е", "в Р.п., окончание -и", "в Д.п., окончание -и"], 4, "Обратился (к кому? — Д.п.) к молодёжи (3-жіктеу, жалғауы -и)."],
+      ["№99", "Суффикс -чик пишется в словах:", ["пиль…ик, стеколь…ик, камен…ик", "кровель…ик, уголь…ик, буриль…ик", "регулиров…ик, литей…ик, фрезеров...ик", "добыт…ик, обид…ик, смаз…ик", "бетон…ик, табун…ик, заправ..ик"], 3, "Түбірі д, т, з, с, ж әріптеріне аяқталғанда «-чик» жұрнағы жазылады: добытчик, обидчик, смазчик."],
+      ["№100", "В какой строке все прилагательные пишутся с суффиксом -ск-?", ["комендант..ий час, брат..ая помощь, близ..ие друзья", "немец..ий язык, казах..ий народ, богатыр..ий рост", "таджик..ий танец, Кавказ..ие горы, француз..ий язык", "скольз..ая дорога, январ..ие каникулы, матрос..ий танец", "уз..ий пояс, узбек..ий плов, рус..ий язык"], 3, "«Скользкий, январские, матросский» — барлығында «-ск-» жұрнағы жазылады. Қалған қатарларда «-к-» жұрнағы бар (близкий, немецкий, таджикский, узкий)."],
+
+      // ==================== MODULE 2.3 (Questions 101–150) ====================
+      ["№101", "Что обозначает прилагательное как часть речи?", ["предмет", "действие", "признак предмета", "признак признака", "количество"], 2, "Сын есім (имя прилагательное) заттың сынын (признак предмета) білдіреді."],
+      ["№102", "С какой частью речи полные прилагательные согласуются в роде, числе и падеже?", ["существительным", "наречием", "числительным", "глаголом", "все ответы верны"], 0, "Толық сын есімдер зат есіммен (с существительным) род, сан және септік бойынша қиысады."],
+      ["№103", "Как изменяются полные прилагательные?", ["по лицам и числам", "по временам и лицам", "по временам и падежам", "по родам, числам и падежам", "все ответы верны"], 3, "Толық сын есімдер род, сан және септік бойынша (по родам, числам и падежам) түрленеді."],
+      ["№104", "Как изменяются краткие прилагательные?", ["по лицам и числам", "по родам и числам", "по временам и падежам", "по родам, числам и падежам", "по временам и лицам"], 1, "Қысқа сын есімдер (краткие прилагательные) септелмейді, тек род және сан бойынша (по родам и числам: красив, красива, красиво, красивы) өзгереді."],
+      ["№105", "Каким членом предложения чаще всего бывают полные прилагательные?", ["подлежащим", "сказуемым", "определением", "дополнением", "обстоятельством"], 2, "Толық сын есімдер сөйлемде көбінесе анықтауыш (определение) қызметін атқарады."],
+      ["№106", "Сколько разрядов у прилагательных?", ["один", "два", "три", "четыре", "пять"], 2, "Сын есімнің 3 мағыналық тобы (разряда) бар: качественные (сапалық), относительные (қатыстық), притяжательные (тәуелдік)."],
+      ["№107", "Какой разряд прилагательного может иметь краткую форму и степени сравнения?", ["качественные", "относительные", "притяжательные", "нет правильного ответа", "все ответы верны"], 0, "Қысқа форма мен шырай формалары тек сапалық сын есімдерде (качественные прилагательные) болады."],
+      ["№108", "В какой степени употреблено прилагательное в предложении: Она была для меня красивее всех?", ["в простой сравнительной", "составной сравнительной", "в составной превосходной", "в простой превосходной", "нет правильного ответа"], 2, "Жай салыстырмалы шырай + «всех» сөзі (красивее всех) күшейтпелі шырайдың құрама түрін (составная превосходная степень) жасайды."],
+      ["№109", "Как образуется простая превосходная степень прилагательного?", ["путем добавления суффиксов -айш-, -ейш-", "путем добавления суффиксов -ее-, -е-, -ше-, -ей-", "путем добавления слов более или менее", "путем добавления слов наиболее, самый, всех", "путем добавления слов очень, сильно"], 0, "Күшейтпелі шырайдың жай түрі (простая превосходная степень) «-айш-», «-ейш-» жұрнақтары арқылы жасалады (величайший, умнейший)."],
+      ["№110", "В каком падеже прилагательные мужского и среднего рода единственного числа имеют окончания -ым и -им?", ["в Родительном падеже", "в Дательном падеже", "в Творительном падеже", "в Предложном падеже", "в Винительном падеже"], 2, "Творительный падежде (каким? — новым домом, синим морем) «-ым», «-им» жалғаулары болады."],
+      ["№111", "Укажите строку, где все прилагательные качественные:", ["милая мама, родной брат, Валина кукла", "городская квартира, стальной кинжал, светлое небо", "сладкий чай, кислый лимон, ценная вещь", "соломенная крыша, громкий голос, медвежья услуга", "белые стены, волчья яма, дорожный костюм"], 2, "«Сладкий, кислый, ценная» — барлығы сапалық сын есімдер (слаще, кислее, ценнее)."],
+      ["№112", "Укажите прилагательные, которые образованы от существительных с основой на -н- и пишутся с нн:", ["кожаный, песчаный, утиный", "карманный, туманный, сонный", "деревянный, стеклянный, оловянный", "революционный, вещественный, производственный", "медный, ветреный, лебединый"], 1, "Карман + -н- → карманный; туман + -н- → туманный; сон + -н- → сонный (түбірі -н-ға бітетін зат есім + -н- жұрнағы)."],
+      ["№113", "Найдите прилагательные с нн:", ["пря…ый, кожа…ый, зеле…ый", "оловя…ый, деревя…ый, стекля…ый", "стари…ый, исти…ый, проч…ый", "лет…ий, осе…ий, зим…ий", "солнеч…ый, пасмур…ый, ра…ий"], 1, "«Оловянный, деревянный, стеклянный» — ерекшелік сөздер, әрқашан «нн»-мен жазылады."],
+      ["№114", "Укажите, чем выражено сказуемое в предложении: Велики и необъятны просторы нашего Казахстана.", ["краткими прилагательными", "причастными оборотами", "существительными", "наречиями", "полными прилагательными"], 0, "Просторы (каковы?) велики и необъятны — қысқа сын есімдер (краткие прилагательные)."],
+      ["№115", "Укажите относительное прилагательное:", ["сладкий", "деревянный", "мокрый", "мудрый", "красивый"], 1, "«Деревянный» (материалға қатысты) — қатыстық сын есім (относительное прилагательное)."],
+      ["№116", "От какой части речи образованы прилагательные: летний, интересный, сентябрьский, французский?", ["от глаголов", "от существительных", "от наречий", "от местоимений", "от числительных"], 1, "Лето → летний, интерес → интересный, сентябрь → сентябрьский, Франция → французский — барлығы зат есімдерден (от существительных) жасалған."],
+      ["№117", "Укажите прилагательное в форме простой превосходной степени:", ["высокий", "выше", "высочайший", "самый высокий", "выше всех"], 2, "«Высочайший» (-айш- жұрнағы) — күшейтпелі шырайдың жай түрі."],
+      ["№118", "Какая форма прилагательного образуется при помощи суффиксов -ее, -ей, -е, -ше?", ["форма составной сравнительной степени", "форма простой сравнительной степени", "краткая форма", "форма составной превосходной степени", "форма простой превосходной степени"], 1, "«-ее, -ей, -е, -ше» жұрнақтары арқылы салыстырмалы шырайдың жай түрі (простая сравнительная степень) жасалады."],
+      ["№119", "Прилагательные, обозначающие признак, который не может проявляться в большей или меньшей степени:", ["относительные", "качественные", "указательные", "возвратные", "переходные"], 0, "Қатыстық сын есімдер (относительные прилагательные) заттың белгісін басқа затқа, орынға, уақытқа қатысы арқылы білдіреді, олардың дәрежесі өзгермейді."],
+      ["№120", "В какой строке все прилагательные употреблены в прямом значении?", ["светлая душа, золотое сердце, тяжелый характер", "скользкий человек, золотая пшеница, тяжелое горе", "железная подкова, золотое кольцо, стальная игла", "железное здоровье, золотые руки, стальная воля", "лисья душа, трусливый заяц, медвежья походка"], 2, "«Железная подкова, золотое кольцо, стальная игла» — барлығы нақты металл материалын білдіретін тура мағынада тұр."],
+      ["№121", "Какие местоимения относятся к притяжательным?", ["ты, сам, самый, каждый, иной", "себя, свой, мы, твой, этот, тот", "мой, твой, наш, ваш, свой", "свой, сам, самый, мой, я", "ты, сам, он, свой, мой, они"], 2, "«Мой, твой, наш, ваш, свой» — тәуелдік есімдіктер (притяжательные местоимения)."],
+      ["№122", "Определите разряд местоимения в предложении: Мне снится сын.", ["отрицательное", "личное", "притяжательное", "возвратное", "определительное"], 1, "«Мне» — «я» жіктеу есімдігінің (личное местоимение) Дательный падеж формасы."],
+      ["№123", "Какие местоимения относятся к разряду определительных?", ["всякий, некоторый, каждый", "другой, такой, иной", "каждый, всякий, любой", "самый, весь, ваши", "какой, который, самый"], 2, "«Каждый, всякий, любой» — жалпылау (анықтауыш) есімдіктері (определительные местоимения)."],
+      ["№124", "Укажите, в каком случае местоимение мой может быть заменено местоимением свой:", ["Напрасно прятал я в траву мою усталую голову.", "Я чувствовал, что голос мой зазвенел угрозой.", "Змея скользнула меж камней, но страх не сжал души моей.", "Стало известно, что родня моя давно уехала отсюда.", "Я понимал, что мой ответ не убеждает присутствующих в зале."], 0, "Іс-әрекет субъектісі («я») заттың иесімен сәйкес келгенде «свой» қолданылады: я прятал (чью?) свою усталую голову."],
+      ["№125", "Укажите местоимение, которое не имеет форму И.п.:", ["кто", "я", "ты", "себя", "который"], 3, "«Себя» өздік есімдігінің Атау септігі (Именительный падеж), роды және саны жоқ."],
+      ["№126", "К какой части речи относятся слова некто, некоторый?", ["глагол", "местоимение", "имя существительное", "имя числительное", "имя прилагательное"], 1, "«Некто, некоторый» — белгісіздік есімдіктері (неопределённые местоимения)."],
+      ["№127", "Отметьте разряд местоимения себя:", ["возвратное", "притяжательное", "личное", "указательное", "отрицательное"], 0, "«Себя» — өздік есімдік (возвратное местоимение)."],
+      ["№128", "Найдите указательное местоимение:", ["нигде", "себя", "твой", "несколько", "этот"], 4, "«Этот» — сілтеу есімдігі (указательное местоимение)."],
+      ["№129", "Определите разряд выделенного местоимения: СВОЯ рубашка ближе к телу.", ["отрицательное", "личное", "притяжательное", "возвратное", "определительное"], 2, "«Своя» (чья?) — тәуелдік есімдік (притяжательное местоимение)."],
+      ["№130", "Укажите строку с отрицательными местоимениями:", ["тот, этот, таков", "мой, твой, наш, ваш", "никто, никакой, ничто", "сам, самый, весь, всякий", "некто, нечто, некоторый"], 2, "«Никто, никакой, ничто» — болымсыздық есімдіктері (отрицательные местоимения)."],
+      ["№131", "Укажите предложение, в котором местоимение с ни- пишется слитно:", ["Мы услышали (н...)что интересное.", "Нам (н...)кто не ответил.", "(Н...) с кем было разговаривать.", "Он не ждал н...(от) кого ответа.", "(Н..)чего было и думать о морском путешествии."], 1, "Екпінсіз күйде, предлогсыз «никто» бірге жазылады (Нам никто не ответил). «Не́что, не́ с кем, не́чего» — екпінді «не-» жазылады."],
+      ["№132", "Укажите предложение, в котором есть относительное местоимение:", ["Мы подошли к небольшому озеру.", "Весенний воздух полон аромата и свежести.", "Змея скользнула меж камней, но страх не сжал души моей.", "Был субботний вечер, заходило солнце.", "Друг читает книгу, которую ему подарили однокурсники."], 4, "Бағыныңқы сөйлемді байланыстырып тұрған «которую» сөзі — қатыстық есімдік (относительное местоимение)."],
+      ["№133", "Укажите местоимение, которое пишется через дефис:", ["Спросить (кое) у кого.", "(Н...)кто не ответил.", "(Н...) с кем было разговаривать.", "Надо встретиться и передать (кое)что.", "Он (кое) с чем не согласился."], 3, "«Кое-» приставкасы предлогсыз дефис арқылы жазылады: кое-что. Егер ортасында предлог болса, бөлек жазылады (кое у кого, кое с чем)."],
+      ["№134", "Укажите вариант с личным местоимением:", ["моя тетрадь", "найти себя", "грустить обо мне", "сказать что-то", "наш учебник"], 2, "«Обо мне» — «я» жіктеу есімдігінің (личное местоимение) Предложный падеж формасы."],
+      ["№135", "Местоимения о тебе, надо мной, к вам, с ним:", ["отрицательные", "личные", "притяжательные", "относительные", "неопределённые"], 1, "Бұлар «ты, я, вы, он» жіктеу есімдіктерінің (личные местоимения) жанама септік формалары."],
+      ["№136", "Укажите, какая часть речи указывает на предметы, признаки и количества, но не называет их:", ["имя существительное", "имя прилагательное", "имя числительное", "местоимение", "глагол"], 3, "Затты, сынды, санды атамай, соларды нұсқап көрсететін сөз табы — есімдік (местоимение)."],
+      ["№137", "Местоимение какого разряда не имеет рода, числа и именительного падежа?", ["отрицательное", "личное", "притяжательное", "возвратное", "неопределённое"], 3, "Өздік есімдік (возвратное местоимение «себя») роды, саны және Атау септігі жоқ есімдік."],
+      ["№138", "Какие неопределённые местоимения не изменяются по падежам?", ["кое-кто, кое-что", "некто, нечто", "некоторый, кто-нибудь", "что-либо, кто-либо", "какой-то, какой-нибудь"], 1, "«Некто» (тек И.п.) және «нечто» (тек И.п. және В.п.) септік бойынша өзгермейді."],
+      ["№139", "Где используется личное местоимение в значении притяжательного?", ["Мать с тревогой смотрела на всех.", "Он нашел их не сразу.", "Никто не считался с ее желанием.", "Все просили ее спеть.", "Я готов поспорить с вами."], 2, "«С её желанием» (чьим желанием?) — «она» жіктеу есімдігінің Р.п. формасы тәуелдік (притяжательное) мағынасында қолданылған."],
+      ["№140", "Укажите ряд с правильным склонением местоимения ничто:", ["ничто, ничего, ничему, ничто, ничем, ни о чём", "ничто, ничему, ничему, ничто, ничему, ни о чём", "ничто, ничего, ничему, ничего, ничему, ни о чём", "ничто, ничего, ничего, ничто, ничем, ни о чём", "ничто, ничего, ничто, ничего, ничем, ни о чём"], 0, "Дұрыс септелуі: И.п. ничто, Р.п. ничего, Д.п. ничему, В.п. ничто, Т.п. ничем, П.п. ни о чём."],
+      ["№141", "Укажите предложение, в котором сказуемое выражено местоимением:", ["Морозна ночь, все небо ясно.", "Улица – моя, дома – мои.", "Все лыжники пришли одновременно.", "Мы с тобой родные братья: я - рабочий, ты - мужик.", "Я буду рад помочь вам."], 1, "Улица (какова? чья?) — моя; дома (каковы? чьи?) — мои. Баяндауыштар тәуелдік есімдіктермен берілген."],
+      ["№142", "Укажите предложение, в котором подлежащее выражено местоимением:", ["Планета людей должна принадлежать людям.", "Для меня жить – значит работать.", "Ничто не возникает.", "Был трудный бой.", "В полдень приползли из боя двое."], 2, "Бастауыш (что?): «Ничто» (болымсыздық есімдігі)."],
+      ["№143", "Что такое местоимение?", ["Слова, обозначающие действие.", "Слова, указывающие на предмет, признаки, но не называющие их.", "Слова, обозначающие количество при счете.", "Слова, обозначающие предметы.", "Слова, обозначающие признаки предмета."], 1, "Есімдік — затты, белгіні, санды атамай, оларға нұсқайтын сөз табы."],
+      ["№144", "Укажите возвратное местоимение:", ["никакой, ничей, нигде", "кто-то, кое-где, как-нибудь", "мы, вы, он, нас, меня", "себя", "самый, всякий, каждый"], 3, "«Себя» — жалғыз өздік есімдік (возвратное местоимение)."],
+      ["№145", "Укажите местоимение, которое не изменяется по числам:", ["кто", "я", "ты", "он", "это"], 0, "«Кто» сұрау есімдігінің көпше түрі жоқ (сан бойынша өзгермейді)."],
+      ["№146", "Укажите определительные местоимения:", ["тот, всякий, ты", "каждый, всякий, другой", "кто, что, такой", "этот, сам, они", "я, ты, вы"], 1, "«Каждый, всякий, другой» — жалпылау (определительные) есімдіктері."],
+      ["№147", "Что обозначает имя числительное?", ["действие", "предмет", "количество и порядок при счете", "признак предмета", "признак действия"], 2, "Сан есім (имя числительное) заттың санын және санау ретін (количество и порядок при счёте) білдіреді."],
+      ["№148", "Укажите разряды числительных по значению:", ["простые, сложные, составные", "количественные, порядковые", "качественные, относительные", "односоставные, двусоставные", "полные, краткие"], 1, "Мағынасына қарай сан есімдер есептік (количественные) және реттік (порядковые) болып бөлінеді."],
+      ["№149", "Укажите вариант, где в конце числительного пишется ь:", ["пятьдесят..", "семнадцат..", "семьдесят..", "девятьсот..", "восемьдесят.."], 1, "5-тен 20-ға дейінгі және 30 сан есімдерінің соңында «ь» жазылады (семнадцать). 50–80 және 500–900 сан есімдерінде «ь» сөз ортасында жазылады."],
+      ["№150", "В каком числительном пишется -нн-?", ["три..адцать", "две..адцать", "четыр..адцать", "оди..адцать", "восем..адцать"], 3, "«Одиннадцать» (один + на + дцать) сөзінде екі «нн» жазылады."],
+
+      // ==================== MODULE 2.4 (Questions 151–200 + 10 final questions = 48 items) ====================
+      ["№151", "Укажите собирательные числительные:", ["сколько, немного, мало", "две трети, девять десятых, три шестых", "двое, трое, шестеро", "пять, четыреста сорок три, триста", "двадцать, сто, шесть"], 2, "«Двое, трое, шестеро» — жинақтық сан есімдер (собирательные числительные)."],
+      ["№152", "Укажите правильную форму творительного падежа числительного 777:", ["семистам семидесяти семи", "семьюстами семьюдесятью семью", "семистах семидесяти семи", "семьсот семьдесят семь", "нет правильного ответа"], 1, "Құрама есептік сан есімде әрбір сөз септеледі: Т.п. (кем? чем?) семьюстами семьюдесятью семью."],
+      ["№153", "Укажите предложение, в котором подлежащее выражено числительным:", ["У сильного всегда бессильный виноват.", "Пять не делится на два.", "Петь с чужого голоса всегда плохо.", "Есть одна птица, которая не боится людей.", "Пусть сильнее грянет буря."], 1, "Бастауыш (что?): «Пять» (есептік сан есім)."],
+      ["№154", "Укажите предложение, в котором наречие является сказуемым:", ["Солнце высоко поднялось над горизонтом.", "В комнате душно.", "Неожиданно началась оттепель.", "Вдали виднелось село.", "Быстро неслось грозовое облако."], 1, "Жақсыз сөйлемдегі күй-жағдайды білдіретін сөз (категория состояния / предикативное наречие): В комнате (каково?) душно."],
+      ["№155", "Укажите наречия, обозначающие причину:", ["вчера, утром", "вдруг, верхом", "сгоряча, сослепу", "завтра, назло", "нарочно, дотемна"], 2, "«Сгоряча, сослепу» (почему? отчего?) — себеп үстеулері (наречия причины)."],
+      ["№156", "Укажите способ образования наречия смело:", ["суффиксальный", "приставочный", "сложение", "приставочно-суффиксальный", "сложение с прибавлением суффикса"], 0, "Смелый + -о → смело (суффиксальный способ)."],
+      ["№157", "Укажите наречия без мягкого знака после шипящих:", ["вскач.., навзнич.., сплош..", "уж.., замуж.., невтерпеж..", "настеж.., заполноч.., невмоч..", "невтерпеж.., вскач.., сплош..", "невтерпеж.., сплош.., вскач.."], 1, "Ерекшелік сөздер: «уж, замуж, невтерпёж» үстеулерінің соңында «ь» жазылмайды. Басқа ызың дыбысқа бітетін үстеулерде «ь» жазылады (вскачь, навзничь, сплошь, настежь)."],
+      ["№158", "Укажите наречие с буквой о:", ["досыт..", "издавн..", "изредк..", "снов..", "начист.."], 4, "«На-» приставкасынан кейін «-о» жазылады: начисто. «До-», «из-», «с-» приставкаларынан кейін «-а» жазылады (досыта, издавна, изредка, снова)."],
+      ["№159", "Какие наречия пишутся через дефис:", ["(по)осеннему, (по)заячьи, (в)пятых", "бок(о)бок, (на)сухо, (за)темно", "(из)давна, (на)право, (на)лево", "(в)верху, (без)устали, (в)одиночку", "(в)крутую, (в)рукопашную, (в)слепую"], 0, "«По-» + «-ему/-ому/-и» (по-осеннему, по-заячьи) және «в-/во-» + «-ых/-их» (в-пятых) үстеулері дефис арқылы жазылады."],
+      ["№160", "Определите разряд наречий тотчас, рано, накануне:", ["места", "времени", "причины", "цели", "образа действия"], 1, "«Тотчас, рано, накануне» (когда?) — мезгіл үстеулері (наречия времени)."],
+      ["№161", "Глагол обозначает:", ["действие или состояние предмета", "количество предмета", "признак предмета", "предмет", "связь слов"], 0, "Етістік (глагол) заттың қимылын немесе күйін (действие или состояние предмета) білдіреді."],
+      ["№162", "Укажите глагол 2 спряжения:", ["клеить", "бороться", "стелить", "колоть", "умываться"], 0, "«Клеить» (-ить-ке бітеді, ерекшелікке жатпайды) — II жіктеу. «Стелить» (ерекшелік), «бороться, колоть, умываться» — I жіктеу."],
+      ["№163", "Какие глаголы относятся к разноспрягаемым?", ["бежать, хотеть", "пилить, молотить", "видеть, зависеть", "держать, гнать", "обидеть, спешить"], 0, "«Бежать» және «хотеть» — әртүрлі жіктелетін етістіктер (разноспрягаемые глаголы: I және II жіктеу жалғауларын қатар қабылдайды)."],
+      ["№164", "Укажите безличные глаголы:", ["вечереет, знобит, мечтается", "пишу, читаю, считаю", "подводит, пахнет, смотрит", "убедить, чудить, приютить", "бегут, идут, кочуют"], 0, "«Вечереет, знобит, мечтается» — іс-әрекет иесіз (бастауышсыз) орындалатын жақсыз етістіктер (безличные глаголы)."],
+      ["№165", "Укажите глагол, в котором -ться пишется с мягким знаком:", ["Он может в свободное время занимат…ся спортом.", "По дороге стелет…ся туман.", "Он охотно занимает…ся спортом.", "Мне нравит…ся путешествовать.", "В лесу легко дышит…ся."], 0, "Сұрағы: может (что делать?) заниматься — тұйық етістік (инфинитив) болғандықтан «-ться» жазылады. Қалғандары (что делает?) — «-тся»."],
+      ["№166", "Укажите ряд с правильным склонением местоимения ничто (повторный вопрос экзаменационной базы):", ["ничто, ничего, ничему, ничто, ничем, ни о чём", "ничто, ничему, ничему, ничто, ничему, ни о чём", "ничто, ничего, ничему, ничего, ничему, ни о чём", "ничто, ничего, ничего, ничто, ничем, ни о чём", "ничто, ничего, ничто, ничего, ничем, ни о чём"], 0, "Дұрыс септелуі: ничто, ничего, ничему, ничто, ничем, ни о чём."],
+      ["№167", "Укажите наречие, которое не употребляется без не:", ["нередко", "нелепо", "неинтересно", "нескучно", "невесело"], 1, "«Нелепо» сөзі «не-» бөлшегінсіз қолданылмайды («лепо» сөзі қазіргі тілде жоқ)."],
+      ["№168", "На какой вопрос отвечают наречия, обозначающие время?", ["почему?", "где?", "когда?", "сколько?", "каким образом?"], 2, "Мезгіл үстеулері (наречия времени) «когда? как долго? с каких пор?» сұрақтарына жауап береді."],
+      ["№169", "На какой вопрос отвечают наречия, обозначающие место?", ["почему?", "откуда?", "когда?", "сколько?", "каким образом?"], 1, "Мекен үстеулері (наречия места) «где? куда? откуда?» сұрақтарына жауап береді."],
+      ["№170", "Укажите деепричастия совершенного вида:", ["отказав, заперев, отвернувшись", "требуя, жуя, ликуя", "спеша, держа, ржавея", "воюя, играя, балуя", "пряча, рисуя, глядя"], 0, "«Отказав, заперев, отвернувшись» (что сделав?) — аяқталған түрдегі көсемшелер (деепричастия совершенного вида)."],
+      ["№171", "Какая часть речи по значению делится на два разряда: количественные и порядковые?", ["прилагательное", "причастие", "местоимение", "числительное", "глагол"], 3, "Сан есім (числительное) мағынасына қарай есептік (количественные) және реттік (порядковые) болып бөлінеді."],
+      ["№172", "Укажите вариант с отрицательным местоимением:", ["видеть себя", "говорить с ней", "писать о них", "наш вопрос", "не знать никого"], 4, "«Никого» — «никто» болымсыздық есімдігінің (отрицательное местоимение) Родительный/Винительный падеж формасы."],
+      ["№173", "Укажите ряд с правильным склонением местоимения он:", ["он, его, ему, его, им, о нём", "он, ему, его, он, им, о нём", "он, его, его, его, ему, о нём", "он, им, ему, его, ему, о нём", "он, его, нему, он, им, о нём"], 0, "Дұрыс септелуі: И.п. он, Р.п. его, Д.п. ему, В.п. его, Т.п. им, П.п. о нём."],
+      ["№174", "Укажите глагол в изъявительном наклонении:", ["читал бы", "читайте", "читала", "читать", "прочитай"], 2, "«Читала» — ашық рай (изъявительное наклонение, өткен шақ). «Читал бы» — қалау рай (условное), «читайте, прочитай» — бұйрық рай (повелительное), «читать» — инфинитив."],
+      ["№175", "Укажите наречия, обозначающие цель:", ["допоздна, недалеко", "назло, нарочно", "мгновенно, быстро", "внизу, рядом", "медленно, быстро"], 1, "«Назло, нарочно» (зачем? с какой целью?) — мақсат үстеулері (наречия цели)."],
+      ["№176", "Укажите наречия, обозначающие время:", ["украдкой, нарочно", "назло, поневоле", "вчера, когда-нибудь", "медленно, быстро", "жарко, сверху"], 2, "«Вчера, когда-нибудь» (когда?) — мезгіл үстеулері (наречия времени)."],
+      ["№177", "Укажите наречия, обозначающие образ действия:", ["по-приятельски, бегом", "завтра, вечером", "около, холодно", "назло, затем", "утром, вчера"], 0, "«По-приятельски, бегом» (как? каким образом?) — қимыл-сын үстеулері (наречия образа действия)."],
+      ["№178", "Укажите наречия, обозначающие место:", ["назло, нарочно", "сверху, вблизи", "вслепую, впустую", "вчера, утром", "медленно, быстро"], 1, "«Сверху, вблизи» (где? откуда?) — мекен үстеулері (наречия места)."],
+      ["№179", "Укажите наречия, обозначающие образ действия:", ["завтра, вечером", "назло, затем", "украдкой, вполголоса", "сверху, вдоль", "спроста, нарочно"], 2, "«Украдкой, вполголоса» (как? каким образом?) — қимыл-сын үстеулері (наречия образа действия)."],
+      ["№180", "Укажите наречия, обозначающие причину:", ["поневоле, впустую", "сегодня, завтра", "вблизи, вдали", "случайно, медленно", "спроста, сдуру"], 4, "«Спроста, сдуру» (почему? отчего?) — себеп үстеулері (наречия причины)."],
+      ["№181", "Укажите значение фразеологизма носить на руках:", ["баловать", "ругать", "исчезать", "не слушать", "вспоминать"], 0, "«Носить на руках» — еркелету, қатты қадірлеу, баптау (баловать, лелеять)."],
+      ["№182", "Укажите фразеологизм, синонимичный слову бесполезно:", ["как зеницу ока", "как снег на голову", "как рыба об лёд", "как две капли воды", "как рыба в воде"], 2, "«Биться как рыба об лёд» — нәтижесіз, босқа әуре болу (бесполезно, безрезультатно)."],
+      ["№183", "Назовите фразеологизм, синонимичный слову неожиданно:", ["как снег на голову", "рукой подать", "медный лоб", "нить Ариадны", "кот наплакал"], 0, "«Как снег на голову» — аяқ астынан, күтпеген жерден (неожиданно, внезапно)."],
+      ["№184", "Отметьте существительные мужского рода:", ["кофе, стол, юноша", "авеню, леди, мисс", "кашне, пальто, портмоне", "общество, агентство, министерство", "лето, зеркало, племя"], 0, "«Кофе» (м.р.), «стол» (м.р.), «юноша» (ер адамды білдіретін -а жалғаулы зат есім — м.р.)."],
+      ["№185", "Укажите собственные имена существительные:", ["Кавказ, Урал, Волга", "страна, море, памятник", "город, река, гора", "лес, гора, озеро", "стол, книга, молодежь"], 0, "«Кавказ, Урал, Волга» — географиялық жалқы есімдер (собственные имена существительные), бас әріппен жазылады."],
+      ["№186", "Укажите глагол настоящего времени:", ["читал", "прочитает", "написали", "пишет", "написал бы"], 3, "«Пишет» (что делает?) — осы шақ (настоящее время). «Читал, написали» — өткен шақ, «прочитает» — келер шақ."],
+      ["№187", "Укажите глагол в неопределённой форме:", ["смотрю", "смотрел", "смотреть", "смотрите", "смотрит"], 2, "«Смотреть» (что делать?) — етістіктің тұйық райы / бастапқы формасы (инфинитив)."],
+      ["№188", "Укажите форму повелительного наклонения:", ["я читаю", "он читает", "читай", "будет читать", "читал"], 2, "«Читай» (оқы!) — бұйрық рай (повелительное наклонение)."],
+      ["№189", "Укажите личную форму глагола:", ["бежать", "петь", "читать", "бегу", "бежать бы"], 3, "«Бегу» (1-жақ, жекеше түр — я бегу) — жіктелген форма (личная форма глагола). «Бежать, петь, читать» — инфинитив."],
+      ["№190", "Укажите возвратный глагол:", ["рисовать", "читает", "умывается", "писать", "несёшь"], 2, "«Умывается» (-ся постфиксі бар) — өздік етістік (возвратный глагол)."],
+      ["№191", "Укажите глагол, имеющий суффикс прошедшего времени:", ["рассказал", "расскажет", "рассказывает", "рассказывать", "расскажи"], 0, "«Рассказал» — өткен шақ жасайтын «-л-» жұрнағы бар (суффикс прошедшего времени -л-)."],
+      ["№192", "Укажите предложение, где глагол – сказуемое:", ["Учитель объясняет тему.", "Объяснение темы важно.", "Учитель в классе.", "Интересное объяснение.", "Учитель и ученики в школе."], 0, "«Учитель (что делает?) объясняет тему» — баяндауыш «объясняет» етістігімен берілген."],
+      ["№193", "Укажите предложение с составным глагольным сказуемым:", ["Ученики в кабинете.", "Ученики будут работать.", "Ученики работают.", "Ученики дружные.", "Ученики работают дружно."], 1, "«Будут работать» — көмекші етістік + инфинитивтен тұратын құрама етістікті баяндауыш (составное глагольное сказуемое, келер шақтың күрделі түрі)."],
+      ["№194", "Укажите предложение с неопределённой формой глагола:", ["Он любит читать книги.", "Он читает книги.", "Он книгу прочитал.", "Он читает вслух.", "Он читает."], 0, "«Читать» (что делать?) — инфинитив (неопределённая форма глагола)."],
+      ["№195", "Укажите прилагательное в краткой форме:", ["умный", "умнее", "умнейший", "умен", "умно"], 3, "«Умён» (каков? м.р.) — қысқа сын есім (краткая форма прилагательного)."],
+      ["№196", "Найдите прилагательное с приставкой:", ["смелый", "высокий", "красивый", "безвредный", "мягок"], 3, "«Без-вред-н-ый» сөзінде «без-» приставкасы бар."],
+      ["№197", "Укажите степень сравнения: «самый интересный»", ["положительная", "сравнительная", "превосходная", "абсолютная", "описательная"], 2, "«Самый + сын есім» — күшейтпелі шырай (превосходная степень)."],
+      ["№198", "Укажите прилагательное, которое изменяется по родам:", ["холодно", "читать", "стеклянный", "белее", "лучше"], 2, "Толық сын есім «стеклянный» род бойынша өзгереді (стеклянный, стеклянная, стеклянное). Салыстырмалы шырай («белее, лучше») род бойынша өзгермейді."],
+      ["№199", "Укажите притяжательное прилагательное:", ["осенний", "мамин", "высокий", "земной", "алый"], 1, "«Мамин» (чей? -ин жұрнағы) — тәуелдік сын есім (притяжательное прилагательное)."],
+      ["№200", "В каком варианте прилагательное в сравнительной степени?", ["добрый", "доброта", "добрейший", "добрее", "добренький"], 3, "«Добрее» (-ее жұрнағы) — салыстырмалы шырай (сравнительная степень)."],
+
+      // ==================== 10 ADDITIONAL EXAM QUESTIONS (Included in Module 2.4) ====================
+      ["№201", "Укажите притяжательное прилагательное:", ["земной", "осенний", "высокий", "мамин", "алый"], 3, "«Мамин» (чей? анасының) — тәуелдік сын есім (притяжательное прилагательное)."],
+      ["№202", "В каком варианте прилагательное в сравнительной степени?", ["добрее", "доброта", "добрейший", "добрый", "добренький"], 0, "«Добрее» — салыстырмалы шырай (сравнительная степень)."],
+      ["№203", "Укажите наречие:", ["вдруг", "быстрый", "веселье", "улыбка", "ранний"], 0, "«Вдруг» (как? когда?) — үстеу (наречие). «Быстрый, ранний» — сын есімдер, «веселье, улыбка» — зат есімдер."],
+      ["№204", "Укажите слово с непроизносимой согласной:", ["солнце", "каша", "поле", "стул", "рама"], 0, "«Солнце» сөзінде «л» әрпі жазылады, бірақ дыбысталмайды (тексеру сөзі: солнышко)."],
+      ["№205", "Укажите личное местоимение:", ["они", "который", "чей", "этот", "любой"], 0, "«Они» (3-жақ, көпше түр) — жіктеу есімдігі (личное местоимение)."],
+      ["№206", "Укажите имя существительное общего рода:", ["стол", "плакса", "девочка", "учитель", "тетрадь"], 1, "«Плакса» (жылауық) — ер балаға да, қыз балаға да айтылатын ортақ тектегі (общий род) зат есім."],
+      ["№207", "Укажите фразеологизм:", ["спустя рукава", "рукава", "спустя", "рука", "рукавчик"], 0, "«Спустя рукава» (салақ, немқұрайлы жұмыс істеу) — тұрақты сөз тіркесі (фразеологизм)."],
+      ["№208", "Укажите сложное слово:", ["дорога", "вода", "стол", "пароход", "белый"], 3, "«Пароход» (пар + о + ход) — екі түбірдің бірігуінен жасалған күрделі сөз (сложное слово)."],
+      ["№209", "Укажите форму творительного падежа множественного числа:", ["словами", "слова", "слов", "слову", "о словах"], 0, "Творительный падеж, көпше түр (кем? чем?): словами (-ами жалғауы)."],
+      ["№210", "Укажите существительное в винительном падеже:", ["дорога", "дорогу", "дороги", "дороге", "дорогой"], 1, "Вижу (кого? что?) дорогу (-у жалғауы) — Винительный падеж."]
+    ];
+
+    // Map RAW_QUESTIONS into structured objects (Total 198 questions)
+    const ALL_QUESTIONS = RAW_QUESTIONS.map(([origLabel, text, options, correctIdx, explanation], index) => ({
+      id: index + 1,
+      origLabel,
+      text,
+      options,
+      correctIdx,
+      explanation
+    }));
+
+    // =========================================================================
+    // STATE MANAGEMENT & LOCAL STORAGE (Separate storage key for Part 2)
+    // =========================================================================
+    const STORAGE_KEY = 'rus_exam_part2_progress_v1';
+    let savedProgress = loadProgress();
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) return JSON.parse(raw);
+      } catch (e) {
+        console.warn('Storage unavailable', e);
+      }
+      return {
+        masteredIds: [],
+        mistakeIds: [],
+        sectionBest: {}
+      };
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(savedProgress));
+      } catch (e) {
+        console.warn('Could not save progress', e);
+      }
+    }
+
+    let session = {
+      mode: 'section',
+      sectionNumber: 1,
+      title: '',
+      questions: [],
+      currentIndex: 0,
+      startTime: null,
+      elapsedSeconds: 0,
+      timerInterval: null
+    };
+
+    const LETTERS = ['A', 'B', 'C', 'D', 'E'];
+
+    // Fisher-Yates Shuffle
+    function shuffleArray(arr) {
+      const copy = [...arr];
+      for (let i = copy.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [copy[i], copy[j]] = [copy[j], copy[i]];
+      }
+      return copy;
+    }
+
+    function prepareQuestions(rawList, shuffleOrder = false) {
+      const source = shuffleOrder ? shuffleArray(rawList) : [...rawList];
+      return source.map(q => {
+        const optionObjects = q.options.map((optText, idx) => ({
+          text: optText,
+          isCorrect: idx === q.correctIdx
+        }));
+        return {
+          id: q.id,
+          origLabel: q.origLabel,
+          text: q.text,
+          explanation: q.explanation,
+          shuffledOptions: shuffleArray(optionObjects),
+          userSelectedIdx: null
+        };
+      });
+    }
+
+    // =========================================================================
+    // NAVIGATION & VIEWS
+    // =========================================================================
+    function switchView(viewName) {
+      ['home', 'quiz', 'results'].forEach(v => {
+        document.getElementById(`view-${v}`).classList.add('hidden');
+      });
+      document.getElementById(`view-${viewName}`).classList.remove('hidden');
+
+      const homeBtn = document.getElementById('home-btn');
+      const headerTimer = document.getElementById('header-timer');
+
+      if (viewName === 'home') {
+        homeBtn.classList.add('hidden');
+        headerTimer.classList.add('hidden');
+        headerTimer.classList.remove('flex');
+        stopTimer();
+        renderHomeDashboard();
+      } else if (viewName === 'quiz') {
+        homeBtn.classList.remove('hidden');
+        headerTimer.classList.remove('hidden');
+        headerTimer.classList.add('flex');
+      } else if (viewName === 'results') {
+        homeBtn.classList.remove('hidden');
+        headerTimer.classList.add('hidden');
+        headerTimer.classList.remove('flex');
+        stopTimer();
+      }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function goHome() {
+      switchView('home');
+    }
+
+    // =========================================================================
+    // HOME DASHBOARD RENDERING
+    // =========================================================================
+    function renderHomeDashboard() {
+      const masteredSet = new Set(savedProgress.masteredIds);
+      const mistakeSet = new Set(savedProgress.mistakeIds);
+
+      document.getElementById('stat-mastered').textContent = masteredSet.size;
+      document.getElementById('stat-mistakes').textContent = mistakeSet.size;
+
+      const btnMistakes = document.getElementById('btn-practice-mistakes');
+      btnMistakes.disabled = mistakeSet.size === 0;
+      btnMistakes.innerHTML = mistakeSet.size > 0
+        ? `<span>🎯 Қате сұрақтармен жұмыс (${mistakeSet.size})</span>`
+        : `<span>🎯 Қате сұрақтар жоқ</span>`;
+
+      const grid = document.getElementById('sections-grid');
+      grid.innerHTML = '';
+
+      const moduleConfigs = [
+        {
+          num: 1,
+          code: "БӨЛІМ 2.1",
+          title: "1-модуль • Лексикология, фразеология және фонетика",
+          rangeLabel: "1–50 сұрақтар (50 сұрақ)",
+          desc: "Синоним, омоним, антоним, көпмағыналы сөздер, фразеологизмдер, буын және дыбыстық талдау."
+        },
+        {
+          num: 2,
+          code: "БӨЛІМ 2.2",
+          title: "2-модуль • Фонетика, сөзжасам және зат есім",
+          rangeLabel: "51–100 сұрақтар (50 сұрақ)",
+          desc: "Ұяң-қатаң дауыссыздар, сөз құрамы, жасалу жолдары, зат есімнің тегі, саны мен септік жалғаулары."
+        },
+        {
+          num: 3,
+          code: "БӨЛІМ 2.3",
+          title: "3-модуль • Сын есім, есімдік және сан есім",
+          rangeLabel: "101–150 сұрақтар (50 сұрақ)",
+          desc: "Сын есімнің шырайлары мен разрядтары, есімдіктердің түрлері мен септелуі, сан есім емлесі."
+        },
+        {
+          num: 4,
+          code: "БӨЛІМ 2.4",
+          title: "4-модуль • Үстеу, етістік және қорытынды сұрақтар",
+          rangeLabel: "151–198 сұрақтар (48 сұрақ)",
+          desc: "Үстеудің мағыналық топтары, етістіктің шақтары, райлары, жіктелуі және қорытынды бақылау."
+        }
+      ];
+
+      moduleConfigs.forEach(cfg => {
+        const startIdx = (cfg.num - 1) * 50;
+        const endIdx = Math.min(cfg.num * 50, ALL_QUESTIONS.length);
+        const slice = ALL_QUESTIONS.slice(startIdx, endIdx);
+        const totalInSlice = slice.length;
+        const masteredInSlice = slice.filter(q => masteredSet.has(q.id)).length;
+        const pct = Math.round((masteredInSlice / totalInSlice) * 100);
+        const best = savedProgress.sectionBest[cfg.num];
+
+        const card = document.createElement('div');
+        card.className = "bg-white rounded-3xl p-6 border border-slate-200 shadow-sm hover:shadow-md hover:border-teal-300 transition flex flex-col justify-between gap-5";
+        card.innerHTML = `
+          <div class="space-y-3">
+            <div class="flex items-center justify-between">
+              <span class="px-3 py-1 rounded-xl bg-teal-50 text-teal-700 text-xs font-extrabold">
+                ${cfg.code}
+              </span>
+              <span class="text-xs font-semibold text-slate-500">
+                ${cfg.rangeLabel}
+              </span>
+            </div>
+            <h4 class="text-lg font-bold text-slate-900">
+              ${cfg.title}
+            </h4>
+            <p class="text-xs text-slate-500 leading-relaxed">
+              ${cfg.desc}
+            </p>
+          </div>
+
+          <div class="space-y-3">
+            <div class="space-y-1.5">
+              <div class="flex justify-between text-xs font-semibold">
+                <span class="text-slate-500">Меңгерілді: ${masteredInSlice}/${totalInSlice}</span>
+                <span class="text-teal-600">${pct}%</span>
+              </div>
+              <div class="w-full h-2 bg-slate-100 rounded-full overflow-hidden">
+                <div class="h-full bg-teal-600 rounded-full transition-all duration-300" style="width: ${pct}%"></div>
+              </div>
+              ${best ? `<p class="text-[11px] text-emerald-600 font-medium">Үздік нәтиже: ${best.correct} / ${best.total}</p>` : ''}
+            </div>
+
+            <button onclick="startSection(${cfg.num})" class="w-full py-3 px-4 rounded-xl bg-teal-600 hover:bg-teal-700 text-white font-semibold text-sm transition shadow-sm flex items-center justify-center gap-2">
+              <span>Тестті бастау</span>
+              <span>→</span>
+            </button>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    // =========================================================================
+    // START MODES
+    // =========================================================================
+    function startSection(sectionNum) {
+      const startIdx = (sectionNum - 1) * 50;
+      const endIdx = Math.min(sectionNum * 50, ALL_QUESTIONS.length);
+      const slice = ALL_QUESTIONS.slice(startIdx, endIdx);
+
+      session = {
+        mode: 'section',
+        sectionNumber: sectionNum,
+        title: `Бөлім 2.${sectionNum} (${startIdx + 1}–${endIdx} сұрақтар)`,
+        questions: prepareQuestions(slice, false),
+        currentIndex: 0,
+        startTime: Date.now(),
+        elapsedSeconds: 0,
+        timerInterval: null
+      };
+
+      beginSession();
+    }
+
+    function startMistakesMode() {
+      const mistakeSet = new Set(savedProgress.mistakeIds);
+      const list = ALL_QUESTIONS.filter(q => mistakeSet.has(q.id));
+      if (list.length === 0) return;
+
+      session = {
+        mode: 'mistakes',
+        sectionNumber: null,
+        title: `Қатемен жұмыс (${list.length} сұрақ)`,
+        questions: prepareQuestions(list, true),
+        currentIndex: 0,
+        startTime: Date.now(),
+        elapsedSeconds: 0,
+        timerInterval: null
+      };
+
+      beginSession();
+    }
+
+    function startAllMixedMode() {
+      session = {
+        mode: 'all',
+        sectionNumber: null,
+        title: `Барлық 198 сұрақ (Аралас)`,
+        questions: prepareQuestions(ALL_QUESTIONS, true),
+        currentIndex: 0,
+        startTime: Date.now(),
+        elapsedSeconds: 0,
+        timerInterval: null
+      };
+
+      beginSession();
+    }
+
+    function restartCurrentSection() {
+      if (session.mode === 'section' && session.sectionNumber) {
+        startSection(session.sectionNumber);
+      } else if (session.mode === 'mistakes') {
+        startMistakesMode();
+      } else {
+        startAllMixedMode();
+      }
+    }
+
+    function retrySessionMistakes() {
+      const missedIds = session.questions
+        .filter(q => q.userSelectedIdx !== null && !q.shuffledOptions[q.userSelectedIdx].isCorrect)
+        .map(q => q.id);
+
+      if (missedIds.length === 0) return;
+      const list = ALL_QUESTIONS.filter(q => missedIds.includes(q.id));
+
+      session = {
+        mode: 'mistakes',
+        sectionNumber: null,
+        title: `Қате сұрақтарды қайталау (${list.length} сұрақ)`,
+        questions: prepareQuestions(list, true),
+        currentIndex: 0,
+        startTime: Date.now(),
+        elapsedSeconds: 0,
+        timerInterval: null
+      };
+
+      beginSession();
+    }
+
+    function beginSession() {
+      document.getElementById('quiz-section-badge').textContent = session.title;
+      document.getElementById('q-total-idx').textContent = session.questions.length;
+      startTimer();
+      renderQuestionNavGrid();
+      renderCurrentQuestion();
+      switchView('quiz');
+    }
+
+    // =========================================================================
+    // TIMER
+    // =========================================================================
+    function formatTime(sec) {
+      const m = Math.floor(sec / 60).toString().padStart(2, '0');
+      const s = (sec % 60).toString().padStart(2, '0');
+      return `${m}:${s}`;
+    }
+
+    function startTimer() {
+      stopTimer();
+      session.elapsedSeconds = 0;
+      document.getElementById('timer-display').textContent = '00:00';
+      session.timerInterval = setInterval(() => {
+        session.elapsedSeconds++;
+        document.getElementById('timer-display').textContent = formatTime(session.elapsedSeconds);
+      }, 1000);
+    }
+
+    function stopTimer() {
+      if (session.timerInterval) {
+        clearInterval(session.timerInterval);
+        session.timerInterval = null;
+      }
+    }
+
+    // =========================================================================
+    // RENDER QUESTION & HANDLE ANSWERS
+    // =========================================================================
+    function renderCurrentQuestion() {
+      const idx = session.currentIndex;
+      const total = session.questions.length;
+      const q = session.questions[idx];
+
+      document.getElementById('q-current-idx').textContent = idx + 1;
+      document.getElementById('q-number-label').textContent = `${idx + 1} / ${total}`;
+      document.getElementById('quiz-orig-num').textContent = `Базадағы ${q.origLabel}`;
+      document.getElementById('question-text').textContent = q.text;
+
+      let correctCount = 0;
+      let wrongCount = 0;
+      session.questions.forEach(item => {
+        if (item.userSelectedIdx !== null) {
+          if (item.shuffledOptions[item.userSelectedIdx].isCorrect) correctCount++;
+          else wrongCount++;
+        }
+      });
+
+      document.getElementById('live-correct').textContent = correctCount;
+      document.getElementById('live-wrong').textContent = wrongCount;
+
+      const answeredCount = correctCount + wrongCount;
+      const progressPct = Math.max(2, Math.round((answeredCount / total) * 100));
+      document.getElementById('quiz-progress-bar').style.width = `${progressPct}%`;
+
+      const optionsContainer = document.getElementById('options-container');
+      optionsContainer.innerHTML = '';
+      const isAnswered = q.userSelectedIdx !== null;
+
+      q.shuffledOptions.forEach((opt, optIdx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.disabled = isAnswered;
+
+        let baseClasses = "w-full text-left p-4 rounded-2xl border-2 transition flex items-start gap-3.5 group ";
+        let badgeClasses = "w-8 h-8 rounded-xl flex items-center justify-center font-bold text-sm shrink-0 transition ";
+
+        if (!isAnswered) {
+          baseClasses += "border-slate-200 bg-white hover:border-teal-500 hover:bg-teal-50/40 cursor-pointer";
+          badgeClasses += "bg-slate-100 text-slate-700 group-hover:bg-teal-600 group-hover:text-white";
+        } else {
+          if (opt.isCorrect) {
+            baseClasses += "border-emerald-500 bg-emerald-50 text-emerald-950 font-semibold";
+            badgeClasses += "bg-emerald-600 text-white";
+          } else if (optIdx === q.userSelectedIdx && !opt.isCorrect) {
+            baseClasses += "border-rose-500 bg-rose-50 text-rose-950 font-semibold";
+            badgeClasses += "bg-rose-600 text-white";
+          } else {
+            baseClasses += "border-slate-100 bg-slate-50/70 text-slate-400 opacity-75";
+            badgeClasses += "bg-slate-200 text-slate-500";
+          }
+        }
+
+        btn.className = baseClasses;
+        btn.onclick = () => selectAnswer(optIdx);
+
+        let statusIcon = '';
+        if (isAnswered) {
+          if (opt.isCorrect) {
+            statusIcon = `<span class="ml-auto text-emerald-600 font-bold text-lg">✓</span>`;
+          } else if (optIdx === q.userSelectedIdx) {
+            statusIcon = `<span class="ml-auto text-rose-600 font-bold text-lg">✕</span>`;
+          }
+        }
+
+        btn.innerHTML = `
+          <span class="${badgeClasses}">${LETTERS[optIdx]}</span>
+          <span class="pt-1 text-sm sm:text-base leading-snug">${escapeHtml(opt.text)}</span>
+          ${statusIcon}
+        `;
+        optionsContainer.appendChild(btn);
+      });
+
+      const feedbackBox = document.getElementById('feedback-box');
+      if (isAnswered) {
+        const chosen = q.shuffledOptions[q.userSelectedIdx];
+        const correctOptIdx = q.shuffledOptions.findIndex(o => o.isCorrect);
+        const correctOpt = q.shuffledOptions[correctOptIdx];
+
+        feedbackBox.classList.remove('hidden');
+        const iconEl = document.getElementById('feedback-icon');
+        const titleEl = document.getElementById('feedback-title');
+        const correctLineEl = document.getElementById('feedback-correct-line');
+        const explEl = document.getElementById('feedback-explanation');
+
+        if (chosen.isCorrect) {
+          feedbackBox.className = "rounded-2xl p-4 sm:p-5 border border-emerald-200 bg-emerald-50/80 text-emerald-950 animate-fade-in";
+          iconEl.className = "w-8 h-8 rounded-xl bg-emerald-600 text-white flex items-center justify-center shrink-0 font-bold text-base mt-0.5";
+          iconEl.textContent = "✓";
+          titleEl.textContent = "Дұрыс жауап!";
+          correctLineEl.textContent = `Сіздің таңдауыңыз: ${LETTERS[q.userSelectedIdx]}) ${chosen.text}`;
+          explEl.innerHTML = `<span class="font-semibold">Түсіндірме:</span> ${escapeHtml(q.explanation)}`;
+        } else {
+          feedbackBox.className = "rounded-2xl p-4 sm:p-5 border-2 border-rose-300 bg-rose-50/90 text-rose-950 animate-fade-in";
+          iconEl.className = "w-8 h-8 rounded-xl bg-rose-600 text-white flex items-center justify-center shrink-0 font-bold text-base mt-0.5";
+          iconEl.textContent = "!";
+          titleEl.textContent = "Қате жауап! Неліктен қате екенін қараңыз:";
+          correctLineEl.innerHTML = `Дұрыс жауап: <span class="underline decoration-emerald-600 decoration-2 font-bold text-emerald-800">${LETTERS[correctOptIdx]}) ${escapeHtml(correctOpt.text)}</span>`;
+          explEl.innerHTML = `<span class="font-bold text-rose-900">Себебі / Ереже:</span> ${escapeHtml(q.explanation)}`;
+        }
+      } else {
+        feedbackBox.classList.add('hidden');
+      }
+
+      document.getElementById('btn-prev').disabled = idx === 0;
+      const nextBtn = document.getElementById('btn-next');
+      if (idx === total - 1) {
+        nextBtn.textContent = "Нәтижені көру ✓";
+        nextBtn.className = "px-6 py-2.5 rounded-xl bg-emerald-600 text-white font-semibold text-sm hover:bg-emerald-700 transition shadow-sm";
+      } else {
+        nextBtn.textContent = "Келесі сұрақ →";
+        nextBtn.className = "px-6 py-2.5 rounded-xl bg-teal-600 text-white font-semibold text-sm hover:bg-teal-700 transition shadow-sm";
+      }
+
+      updateQuestionNavGridHighlight();
+    }
+
+    function selectAnswer(optIdx) {
+      const q = session.questions[session.currentIndex];
+      if (q.userSelectedIdx !== null) return;
+
+      q.userSelectedIdx = optIdx;
+      const isCorrect = q.shuffledOptions[optIdx].isCorrect;
+
+      const masteredSet = new Set(savedProgress.masteredIds);
+      const mistakeSet = new Set(savedProgress.mistakeIds);
+
+      if (isCorrect) {
+        masteredSet.add(q.id);
+        mistakeSet.delete(q.id);
+      } else {
+        mistakeSet.add(q.id);
+      }
+
+      savedProgress.masteredIds = Array.from(masteredSet);
+      savedProgress.mistakeIds = Array.from(mistakeSet);
+      saveProgress();
+
+      renderCurrentQuestion();
+    }
+
+    function nextQuestion() {
+      if (session.currentIndex < session.questions.length - 1) {
+        session.currentIndex++;
+        renderCurrentQuestion();
+      } else {
+        finishQuiz();
+      }
+    }
+
+    function prevQuestion() {
+      if (session.currentIndex > 0) {
+        session.currentIndex--;
+        renderCurrentQuestion();
+      }
+    }
+
+    function jumpToQuestion(idx) {
+      session.currentIndex = idx;
+      renderCurrentQuestion();
+    }
+
+    // =========================================================================
+    // QUESTION NAVIGATOR GRID
+    // =========================================================================
+    function renderQuestionNavGrid() {
+      const grid = document.getElementById('question-nav-grid');
+      grid.innerHTML = '';
+
+      session.questions.forEach((q, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.id = `nav-dot-${idx}`;
+        btn.textContent = idx + 1;
+        btn.onclick = () => jumpToQuestion(idx);
+        grid.appendChild(btn);
+      });
+      updateQuestionNavGridHighlight();
+    }
+
+    function updateQuestionNavGridHighlight() {
+      session.questions.forEach((q, idx) => {
+        const btn = document.getElementById(`nav-dot-${idx}`);
+        if (!btn) return;
+
+        let cls = "h-9 rounded-xl text-xs font-bold transition flex items-center justify-center border ";
+        if (q.userSelectedIdx === null) {
+          cls += "bg-slate-50 text-slate-700 border-slate-200 hover:bg-slate-100";
+        } else if (q.shuffledOptions[q.userSelectedIdx].isCorrect) {
+          cls += "bg-emerald-500 text-white border-emerald-600";
+        } else {
+          cls += "bg-rose-500 text-white border-rose-600";
+        }
+
+        if (idx === session.currentIndex) {
+          cls += " ring-2 ring-teal-600 ring-offset-1";
+        }
+        btn.className = cls;
+      });
+    }
+
+    // =========================================================================
+    // FINISH QUIZ & DETAILED RESULTS SCREEN
+    // =========================================================================
+    let currentReviewFilter = 'all';
+
+    function finishQuiz() {
+      stopTimer();
+
+      const total = session.questions.length;
+      let correct = 0;
+      let wrong = 0;
+
+      session.questions.forEach(q => {
+        if (q.userSelectedIdx !== null) {
+          if (q.shuffledOptions[q.userSelectedIdx].isCorrect) correct++;
+          else wrong++;
+        } else {
+          wrong++;
+        }
+      });
+
+      const percent = Math.round((correct / total) * 100);
+
+      if (session.mode === 'section' && session.sectionNumber) {
+        const prevBest = savedProgress.sectionBest[session.sectionNumber];
+        if (!prevBest || correct > prevBest.correct) {
+          savedProgress.sectionBest[session.sectionNumber] = { correct, total };
+          saveProgress();
+        }
+      }
+
+      document.getElementById('res-section-title').textContent = session.title;
+      document.getElementById('res-percent').textContent = `${percent}%`;
+      document.getElementById('res-correct').textContent = `${correct} / ${total}`;
+      document.getElementById('res-wrong').textContent = wrong;
+      document.getElementById('res-time').textContent = formatTime(session.elapsedSeconds);
+
+      const gradeBadge = document.getElementById('res-grade-badge');
+      let headline = "Жақсы нәтиже!";
+      if (percent >= 90) {
+        headline = "Тамаша! Өте жоғары нәтиже! 🏆";
+        gradeBadge.textContent = "Баға: 5 / A (Өте жақсы)";
+        gradeBadge.className = "inline-block px-3 py-1 rounded-lg bg-emerald-100 text-emerald-800 text-xs font-extrabold";
+      } else if (percent >= 75) {
+        headline = "Жарайсыз! Жақсы нәтиже! 👏";
+        gradeBadge.textContent = "Баға: 4 / B (Жақсы)";
+        gradeBadge.className = "inline-block px-3 py-1 rounded-lg bg-teal-100 text-teal-800 text-xs font-extrabold";
+      } else if (percent >= 50) {
+        headline = "Орташа нәтиже. Қателермен жұмыс істеңіз 💪";
+        gradeBadge.textContent = "Баға: 3 / C (Қанағаттанарлық)";
+        gradeBadge.className = "inline-block px-3 py-1 rounded-lg bg-amber-100 text-amber-800 text-xs font-extrabold";
+      } else {
+        headline = "Тағы да дайындалу керек. Түсіндірмелерді оқып шығыңыз 📚";
+        gradeBadge.textContent = "Баға: 2 / F (Қайта тапсыру қажет)";
+        gradeBadge.className = "inline-block px-3 py-1 rounded-lg bg-rose-100 text-rose-800 text-xs font-extrabold";
+      }
+      document.getElementById('res-headline').textContent = headline;
+
+      const actualWrongAnswered = session.questions.filter(
+        q => q.userSelectedIdx !== null && !q.shuffledOptions[q.userSelectedIdx].isCorrect
+      ).length;
+      const retryBtn = document.getElementById('btn-retry-wrong-session');
+      if (actualWrongAnswered > 0) {
+        retryBtn.classList.remove('hidden');
+        retryBtn.textContent = `🎯 Қате сұрақтарды қайта тапсыру (${actualWrongAnswered})`;
+      } else {
+        retryBtn.classList.add('hidden');
+      }
+
+      document.getElementById('count-all').textContent = total;
+      document.getElementById('count-wrong').textContent = wrong;
+      document.getElementById('count-correct').textContent = correct;
+
+      currentReviewFilter = 'all';
+      renderReviewList('all');
+      switchView('results');
+    }
+
+    function filterReview(filterType) {
+      currentReviewFilter = filterType;
+      ['all', 'wrong', 'correct'].forEach(t => {
+        const tab = document.getElementById(`tab-${t}`);
+        if (t === filterType) {
+          tab.className = "px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold bg-white text-slate-900 shadow-sm transition";
+        } else {
+          tab.className = "px-3.5 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-600 hover:text-slate-900 transition";
+        }
+      });
+      renderReviewList(filterType);
+    }
+
+    function renderReviewList(filterType) {
+      const container = document.getElementById('review-list');
+      container.innerHTML = '';
+
+      const items = session.questions.map((q, idx) => {
+        const isCorrect = q.userSelectedIdx !== null && q.shuffledOptions[q.userSelectedIdx].isCorrect;
+        return { q, idx, isCorrect };
+      }).filter(item => {
+        if (filterType === 'correct') return item.isCorrect;
+        if (filterType === 'wrong') return !item.isCorrect;
+        return true;
+      });
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="text-center py-10 text-slate-500 text-sm">
+            Бұл санатта сұрақтар табылмады.
+          </div>
+        `;
+        return;
+      }
+
+      items.forEach(({ q, idx, isCorrect }) => {
+        const correctOptIdx = q.shuffledOptions.findIndex(o => o.isCorrect);
+        const correctOpt = q.shuffledOptions[correctOptIdx];
+        const userOpt = q.userSelectedIdx !== null ? q.shuffledOptions[q.userSelectedIdx] : null;
+
+        const card = document.createElement('div');
+        card.className = `p-5 rounded-2xl border-2 space-y-3 ${
+          isCorrect ? 'border-emerald-200 bg-emerald-50/30' : 'border-rose-200 bg-rose-50/30'
+        }`;
+
+        card.innerHTML = `
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex items-center gap-2">
+              <span class="px-2.5 py-1 rounded-lg text-xs font-extrabold ${
+                isCorrect ? 'bg-emerald-600 text-white' : 'bg-rose-600 text-white'
+              }">
+                ${isCorrect ? '✓ ДҰРЫС' : '✕ ҚАТЕ'}
+              </span>
+              <span class="text-xs font-bold text-slate-700">Сұрақ №${idx + 1}</span>
+              <span class="text-xs text-slate-400">(Базада ${q.origLabel})</span>
+            </div>
+          </div>
+
+          <p class="font-bold text-slate-900 text-sm sm:text-base leading-relaxed">
+            ${escapeHtml(q.text)}
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 text-xs sm:text-sm">
+            <div class="p-3 rounded-xl border ${
+              isCorrect
+                ? 'bg-emerald-50 border-emerald-200 text-emerald-900'
+                : 'bg-rose-50 border-rose-200 text-rose-900'
+            }">
+              <span class="block text-[11px] uppercase font-bold opacity-75 mb-0.5">Сіздің жауабыңыз:</span>
+              <span class="font-semibold">
+                ${userOpt ? `${LETTERS[q.userSelectedIdx]}) ${escapeHtml(userOpt.text)}` : 'Жауап берілмеген'}
+              </span>
+            </div>
+
+            <div class="p-3 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-950">
+              <span class="block text-[11px] uppercase font-bold text-emerald-700 mb-0.5">Дұрыс жауап:</span>
+              <span class="font-bold">
+                ${LETTERS[correctOptIdx]}) ${escapeHtml(correctOpt.text)}
+              </span>
+            </div>
+          </div>
+
+          <div class="p-3.5 rounded-xl bg-white border border-slate-200 text-xs sm:text-sm text-slate-700 leading-relaxed">
+            <span class="font-bold text-teal-700">💡 Түсіндірме:</span> ${escapeHtml(q.explanation)}
+          </div>
+        `;
+
+        container.appendChild(card);
+      });
+    }
+
+    // =========================================================================
+    // MODAL & UTILITIES
+    // =========================================================================
+    function resetAllProgress() {
+      document.getElementById('modal-title').textContent = "Статистиканы тазарту";
+      document.getElementById('modal-body').textContent = "2-бөлім бойынша сақталған барлық нәтижелер мен қателер тізімін өшіруге сенімдісіз бе?";
+      const confirmBtn = document.getElementById('modal-confirm-btn');
+      confirmBtn.onclick = () => {
+        savedProgress = { masteredIds: [], mistakeIds: [], sectionBest: {} };
+        saveProgress();
+        closeModal();
+        renderHomeDashboard();
+      };
+      document.getElementById('custom-modal').classList.remove('hidden');
+    }
+
+    function closeModal() {
+      document.getElementById('custom-modal').classList.add('hidden');
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    // Keyboard Shortcuts
+    document.addEventListener('keydown', (e) => {
+      const quizVisible = !document.getElementById('view-quiz').classList.contains('hidden');
+      if (!quizVisible) return;
+
+      if (['1', '2', '3', '4', '5'].includes(e.key)) {
+        const optIdx = parseInt(e.key, 10) - 1;
+        const q = session.questions[session.currentIndex];
+        if (q && q.userSelectedIdx === null && optIdx < q.shuffledOptions.length) {
+          selectAnswer(optIdx);
+        }
+      } else if (e.key === 'Enter' || e.key === 'ArrowRight') {
+        nextQuestion();
+      } else if (e.key === 'ArrowLeft') {
+        prevQuestion();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      renderHomeDashboard();
+    });
+  </script>
+</body>
+</html>
+```
